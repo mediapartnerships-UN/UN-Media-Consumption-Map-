@@ -6,14 +6,113 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-11-28T14:29:15+00:00",
+ "retrieved_at": "2026-11-28T19:02:11+00:00",
  "date": "2026-11-28",
  "trends": [
   {
+   "topic": "68567f362007",
+   "display_name": "Elon Musk's government subsidies",
+   "rank": 1,
+   "post_count": 633,
+   "category": "politics",
+   "started": "2026-11-27",
+   "new": false
+  },
+  {
+   "topic": "dad5b43394ca",
+   "display_name": "Musk's USAID cuts and child deaths",
+   "rank": 2,
+   "post_count": 841,
+   "category": "politics",
+   "started": "2026-11-28",
+   "new": true
+  },
+  {
+   "topic": "009cb287d0ef",
+   "display_name": "Earthquake off Manhattan Beach",
+   "rank": 3,
+   "post_count": 1026,
+   "category": "science-tech",
+   "started": "2026-11-28",
+   "new": true
+  },
+  {
+   "topic": "b30e2b26d3d6",
+   "display_name": "Thanksgiving Day celebrations",
+   "rank": 4,
+   "post_count": 22285,
+   "category": "culture",
+   "started": "2026-11-23",
+   "new": false
+  },
+  {
+   "topic": "fefc92426496",
+   "display_name": "Ohio State vs. Michigan",
+   "rank": 5,
+   "post_count": 217,
+   "category": "sports",
+   "started": "2026-11-27",
+   "new": true
+  },
+  {
+   "topic": "049763533cfe",
+   "display_name": "Macy's Thanksgiving Day Parade",
+   "rank": 6,
+   "post_count": 3776,
+   "category": "entertainment",
+   "started": "2026-11-25",
+   "new": true
+  },
+  {
+   "topic": "2fcd468eb9db",
+   "display_name": "Disney's Hexed hits theaters",
+   "rank": 7,
+   "post_count": 181,
+   "category": "entertainment",
+   "started": "2026-11-26",
+   "new": true
+  },
+  {
+   "topic": "2cc52c572630",
+   "display_name": "WWE's AI-voiced Bronson Reed tribute",
+   "rank": 8,
+   "post_count": 950,
+   "category": "sports",
+   "started": "2026-11-28",
+   "new": true
+  },
+  {
+   "topic": "8099a383940e",
+   "display_name": "Sunrise on the Reaping reviews",
+   "rank": 9,
+   "post_count": 1565,
+   "category": "entertainment",
+   "started": "2026-11-17",
+   "new": true
+  },
+  {
+   "topic": "a4c1b75a716f",
+   "display_name": "Banned Nvidia chips reported in Shanghai",
+   "rank": 10,
+   "post_count": 1861,
+   "category": "science-tech",
+   "started": "2026-11-24",
+   "new": false
+  },
+  {
    "topic": "de2412b5cc51",
    "display_name": "NBC pulls ad on Israel aid",
-   "rank": 1,
-   "post_count": 158,
+   "rank": 11,
+   "post_count": 350,
+   "category": "politics",
+   "started": "2026-11-28",
+   "new": true
+  },
+  {
+   "topic": "b032580ca23d",
+   "display_name": "Trump's agenda after midterm elections",
+   "rank": 12,
+   "post_count": 105,
    "category": "politics",
    "started": "2026-11-28",
    "new": true
@@ -21,216 +120,117 @@
   {
    "topic": "672ee501d5a7",
    "display_name": "Israeli strike hits Gaza clinic",
-   "rank": 2,
-   "post_count": 2044,
+   "rank": 13,
+   "post_count": 2308,
    "category": "politics",
    "started": "2026-11-24",
    "new": true
   },
   {
-   "topic": "049763533cfe",
-   "display_name": "Macy's parade postponed to Saturday",
-   "rank": 3,
-   "post_count": 3205,
-   "category": "culture",
-   "started": "2026-11-25",
-   "new": false
-  },
-  {
-   "topic": "00fbbcfbde85",
-   "display_name": "Grand Theft Auto VI",
-   "rank": 4,
-   "post_count": 4547,
-   "category": "entertainment",
-   "started": "2026-11-25",
-   "new": false
-  },
-  {
-   "topic": "062b0da2c4f0",
-   "display_name": "\"Define cinema with a photo\" trend",
-   "rank": 5,
-   "post_count": 193,
-   "category": "entertainment",
-   "started": "2026-11-27",
-   "new": true
-  },
-  {
-   "topic": "a4c1b75a716f",
-   "display_name": "Banned Nvidia chips reported in Shanghai",
-   "rank": 6,
-   "post_count": 1822,
-   "category": "science-tech",
-   "started": "2026-11-24",
-   "new": false
-  },
-  {
-   "topic": "eb851329b118",
-   "display_name": "Gates Foundation funds AI school tools",
-   "rank": 7,
-   "post_count": 346,
-   "category": "science-tech",
-   "started": "2026-11-27",
-   "new": true
-  },
-  {
-   "topic": "ff57499ceaf7",
-   "display_name": "Birthday twin spectrum prompt",
-   "rank": 8,
-   "post_count": 2396,
-   "category": "culture",
-   "started": "2026-11-26",
-   "new": false
-  },
-  {
-   "topic": "b30e2b26d3d6",
-   "display_name": "Thanksgiving Day celebrations",
-   "rank": 9,
-   "post_count": 22055,
-   "category": "culture",
-   "started": "2026-11-23",
-   "new": false
-  },
-  {
-   "topic": "2cc52c572630",
-   "display_name": "WWE's AI-voiced Bronson Reed tribute",
-   "rank": 10,
-   "post_count": 853,
-   "category": "sports",
+   "topic": "ecb69c932822",
+   "display_name": "Millions of children lose SNAP",
+   "rank": 14,
+   "post_count": 542,
+   "category": "politics",
    "started": "2026-11-28",
    "new": true
   },
   {
+   "topic": "6e83a5924f0d",
+   "display_name": "Ukraine claims Libya warship sinking",
+   "rank": 15,
+   "post_count": 4183,
+   "category": "politics",
+   "started": "2026-11-22",
+   "new": false
+  },
+  {
    "topic": "5510cca87eba",
    "display_name": "Van Hollen challenges Schumer",
-   "rank": 11,
-   "post_count": 6363,
+   "rank": 16,
+   "post_count": 6508,
    "category": "politics",
    "started": "2026-11-14",
    "new": false
   },
   {
-   "topic": "7a0e0bdaea55",
-   "display_name": "Victoria votes in state election",
-   "rank": 12,
-   "post_count": 2124,
+   "topic": "42a525891bb2",
+   "display_name": "Hackers breach Air Force cloud platform",
+   "rank": 17,
+   "post_count": 3602,
    "category": "politics",
-   "started": "2026-11-26",
-   "new": false
-  },
-  {
-   "topic": "eecf5d7b03b0",
-   "display_name": "Medicare for All and universal healthcare",
-   "rank": 13,
-   "post_count": 1134,
-   "category": "politics",
-   "started": "2026-11-22",
-   "new": false
+   "started": "2026-11-24",
+   "new": true
   },
   {
    "topic": "a3b64f1cc0e5",
-   "display_name": "Poilievre says NDP not for workers",
-   "rank": 14,
-   "post_count": 437,
+   "display_name": "Wab Kinew tells divisive premiers to quit",
+   "rank": 18,
+   "post_count": 500,
    "category": "politics",
    "started": "2026-11-26",
-   "new": false
-  },
-  {
-   "topic": "6a27ce676985",
-   "display_name": "Gaza families' donation appeals",
-   "rank": 15,
-   "post_count": 1496,
-   "category": "politics",
-   "started": "2026-11-17",
-   "new": false
-  },
-  {
-   "topic": "6e83a5924f0d",
-   "display_name": "Ukraine claims Libya warship sinking",
-   "rank": 16,
-   "post_count": 4091,
-   "category": "politics",
-   "started": "2026-11-22",
-   "new": false
-  },
-  {
-   "topic": "a56eadca42c5",
-   "display_name": "Data center ballot measures",
-   "rank": 17,
-   "post_count": 10412,
-   "category": "politics",
-   "started": "2026-10-29",
-   "new": false
-  },
-  {
-   "topic": "248b96e13014",
-   "display_name": "Spain heads to snap election",
-   "rank": 18,
-   "post_count": 237,
-   "category": "politics",
-   "started": "2026-11-27",
    "new": true
   },
   {
    "topic": "9c4fc14181b0",
    "display_name": "BAAJA permitting reform bill",
    "rank": 19,
-   "post_count": 109,
+   "post_count": 169,
    "category": "politics",
    "started": "2026-11-27",
    "new": true
   },
   {
-   "topic": "75e988121eb8",
-   "display_name": "Congress nears ban on Chinese vehicles",
+   "topic": "bb7164615f0f",
+   "display_name": "Supreme Court Bill 21 ruling",
    "rank": 20,
-   "post_count": 259,
+   "post_count": 480,
    "category": "politics",
-   "started": "2026-11-26",
-   "new": true
-  },
-  {
-   "topic": "e4bcf51aa364",
-   "display_name": "American Airlines jets clip wings",
-   "rank": 21,
-   "post_count": 114,
-   "category": "other",
-   "started": "2026-11-28",
-   "new": true
-  },
-  {
-   "topic": "2fcd468eb9db",
-   "display_name": "Disney's Hexed hits theaters",
-   "rank": 22,
-   "post_count": 154,
-   "category": "entertainment",
-   "started": "2026-11-26",
-   "new": true
-  },
-  {
-   "topic": "8fcc1c707f7e",
-   "display_name": "Amtrak Pennsylvanian ridership nearly doubles",
-   "rank": 23,
-   "post_count": 107,
-   "category": "business",
    "started": "2026-11-27",
    "new": true
   },
   {
-   "topic": "e91b9e15d194",
-   "display_name": "Bird photography",
-   "rank": 24,
-   "post_count": 5077,
-   "category": "culture",
-   "started": "2026-11-11",
+   "topic": "f4960492985c",
+   "display_name": "ICE arrests at Seattle airport",
+   "rank": 21,
+   "post_count": 4831,
+   "category": "politics",
+   "started": "2026-11-21",
    "new": false
   },
   {
-   "topic": "7dca8a077c79",
-   "display_name": "Retailers keep Trump tariff refunds",
-   "rank": 25,
-   "post_count": 123,
+   "topic": "83c4fcfd81e4",
+   "display_name": "Silksong Sea of Sorrow release date",
+   "rank": 22,
+   "post_count": 277,
+   "category": "entertainment",
+   "started": "2026-11-27",
+   "new": false
+  },
+  {
+   "topic": "757e76b4de98",
+   "display_name": "Dune: Part Three faces Avengers: Doomsday",
+   "rank": 23,
+   "post_count": 186,
+   "category": "entertainment",
+   "started": "2026-11-27",
+   "new": true
+  },
+  {
+   "topic": "716f7ca460d4",
+   "display_name": "Nvidia reinstates Jensen Huang",
+   "rank": 24,
+   "post_count": 1431,
    "category": "business",
+   "started": "2026-11-24",
+   "new": false
+  },
+  {
+   "topic": "eb851329b118",
+   "display_name": "Gates Foundation funds AI school tools",
+   "rank": 25,
+   "post_count": 366,
+   "category": "science-tech",
    "started": "2026-11-27",
    "new": true
   }
@@ -624,6 +624,8 @@
    "Data center ballot measures",
    "David Fincher weighs retirement",
    "Disney's Hexed hits theaters",
+   "Dune: Part Three faces Avengers: Doomsday",
+   "Earthquake off Manhattan Beach",
    "Elon Musk's government subsidies",
    "FCC approves SpaceX Starmind satellites",
    "Fox News and American decline",
@@ -631,28 +633,38 @@
    "Gaza families' donation appeals",
    "Grand Theft Auto VI",
    "Hackers breach Air Force cloud platform",
+   "ICE arrests at Seattle airport",
    "ICE reportedly called on lawyer's clients",
    "Israeli strike hits Gaza clinic",
    "Israeli strikes in Gaza",
    "Jazz Chisholm nears Blue Jays deal",
    "Katie Miller car seat claim",
    "King tides flood West Coast",
+   "Macy's Thanksgiving Day Parade",
    "Macy's parade postponed to Saturday",
    "Medicare for All and universal healthcare",
+   "Millions of children lose SNAP",
    "Most famous person you're related to",
+   "Musk's USAID cuts and child deaths",
    "NBA Cup group play games",
    "NBC pulls ad on Israel aid",
    "Nvidia reinstates Jensen Huang",
+   "Ohio State vs. Michigan",
    "Poilievre says NDP not for workers",
    "Retailers keep Trump tariff refunds",
+   "Silksong Sea of Sorrow release date",
    "Spain heads to snap election",
+   "Sunrise on the Reaping reviews",
+   "Supreme Court Bill 21 ruling",
    "Thanksgiving Day celebrations",
    "Thanksgiving storm knocks out power",
    "Trump officials move onto military bases",
+   "Trump's agenda after midterm elections",
    "Ukraine claims Libya warship sinking",
    "Van Hollen challenges Schumer",
    "Victoria votes in state election",
-   "WWE's AI-voiced Bronson Reed tribute"
+   "WWE's AI-voiced Bronson Reed tribute",
+   "Wab Kinew tells divisive premiers to quit"
   ]
  }
 }
