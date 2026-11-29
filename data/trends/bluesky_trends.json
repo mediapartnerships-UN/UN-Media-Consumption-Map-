@@ -6,50 +6,68 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-11-29T14:30:55+00:00",
+ "retrieved_at": "2026-11-29T19:29:08+00:00",
  "date": "2026-11-29",
  "trends": [
   {
-   "topic": "6cd529504917",
-   "display_name": "Trump family crypto token crash",
-   "rank": 1,
-   "post_count": 930,
-   "category": "politics",
-   "started": "2026-11-28",
-   "new": false
-  },
-  {
-   "topic": "d228cc18c924",
-   "display_name": "New Umineko anime announced",
-   "rank": 2,
-   "post_count": 104,
-   "category": "entertainment",
-   "started": "2026-11-29",
-   "new": true
-  },
-  {
    "topic": "248b96e13014",
    "display_name": "Spain heads to snap election",
-   "rank": 3,
-   "post_count": 626,
+   "rank": 1,
+   "post_count": 1020,
    "category": "politics",
    "started": "2026-11-27",
    "new": false
   },
   {
-   "topic": "2917eb4fd266",
-   "display_name": "Mike Love dies at 85",
-   "rank": 4,
-   "post_count": 1970,
+   "topic": "b0d4a1e1ccd5",
+   "display_name": "Rick Rubin's AI creativity comments",
+   "rank": 2,
+   "post_count": 226,
    "category": "entertainment",
    "started": "2026-11-29",
    "new": true
   },
   {
-   "topic": "38e2e4a336d5",
-   "display_name": "Everton vs. Liverpool derby",
+   "topic": "2917eb4fd266",
+   "display_name": "Mike Love dies at 85",
+   "rank": 3,
+   "post_count": 2680,
+   "category": "entertainment",
+   "started": "2026-11-29",
+   "new": true
+  },
+  {
+   "topic": "5510cca87eba",
+   "display_name": "Van Hollen challenges Schumer",
+   "rank": 4,
+   "post_count": 7071,
+   "category": "politics",
+   "started": "2026-11-14",
+   "new": false
+  },
+  {
+   "topic": "b30e2b26d3d6",
+   "display_name": "Thanksgiving Day celebrations",
    "rank": 5,
-   "post_count": 167,
+   "post_count": 22811,
+   "category": "culture",
+   "started": "2026-11-23",
+   "new": false
+  },
+  {
+   "topic": "716f7ca460d4",
+   "display_name": "Nvidia reinstates Jensen Huang",
+   "rank": 6,
+   "post_count": 1714,
+   "category": "business",
+   "started": "2026-11-24",
+   "new": false
+  },
+  {
+   "topic": "0dfb22cc66a0",
+   "display_name": "Chiefs bench Harrison Butker",
+   "rank": 7,
+   "post_count": 160,
    "category": "sports",
    "started": "2026-11-29",
    "new": true
@@ -57,107 +75,44 @@
   {
    "topic": "b91d9d2c1b60",
    "display_name": "Hobbies women find attractive",
-   "rank": 6,
-   "post_count": 756,
+   "rank": 8,
+   "post_count": 1096,
    "category": "culture",
    "started": "2026-11-29",
    "new": true
   },
   {
-   "topic": "fefc92426496",
-   "display_name": "Ohio State vs. Michigan",
-   "rank": 7,
-   "post_count": 470,
-   "category": "sports",
-   "started": "2026-11-27",
-   "new": false
-  },
-  {
-   "topic": "049763533cfe",
-   "display_name": "Macy's Thanksgiving Day Parade",
-   "rank": 8,
-   "post_count": 4309,
-   "category": "entertainment",
-   "started": "2026-11-25",
-   "new": false
-  },
-  {
-   "topic": "e91b9e15d194",
-   "display_name": "Bird photography",
+   "topic": "9a8d3b89eaf4",
+   "display_name": "AI may threaten encryption",
    "rank": 9,
-   "post_count": 5395,
-   "category": "culture",
-   "started": "2026-11-11",
-   "new": false
+   "post_count": 120,
+   "category": "science-tech",
+   "started": "2026-11-29",
+   "new": true
   },
   {
-   "topic": "b30e2b26d3d6",
-   "display_name": "Thanksgiving Day celebrations",
+   "topic": "892aad2d4d59",
+   "display_name": "World tops 2C for nine straight days",
    "rank": 10,
-   "post_count": 22683,
-   "category": "culture",
-   "started": "2026-11-23",
+   "post_count": 460,
+   "category": "science-tech",
+   "started": "2026-11-25",
+   "new": true
+  },
+  {
+   "topic": "6cd529504917",
+   "display_name": "Trump family crypto token crash",
+   "rank": 11,
+   "post_count": 1386,
+   "category": "politics",
+   "started": "2026-11-28",
    "new": false
   },
   {
    "topic": "8cafa36f19d8",
    "display_name": "Iran Starlink use allegations",
-   "rank": 11,
-   "post_count": 1219,
-   "category": "politics",
-   "started": "2026-11-28",
-   "new": false
-  },
-  {
-   "topic": "292b53219eeb",
-   "display_name": "UK may extend TV license to streamers",
    "rank": 12,
-   "post_count": 343,
-   "category": "politics",
-   "started": "2026-11-29",
-   "new": true
-  },
-  {
-   "topic": "b032580ca23d",
-   "display_name": "Trump's agenda after midterm elections",
-   "rank": 13,
-   "post_count": 775,
-   "category": "politics",
-   "started": "2026-11-28",
-   "new": false
-  },
-  {
-   "topic": "8afc6d1e25ea",
-   "display_name": "Netanyahu offers Eisenkot rotation deal",
-   "rank": 14,
-   "post_count": 307,
-   "category": "politics",
-   "started": "2026-11-28",
-   "new": false
-  },
-  {
-   "topic": "4e8d6503bc2f",
-   "display_name": "Alanis Morissette uses ChatGPT for parenting",
-   "rank": 15,
-   "post_count": 282,
-   "category": "entertainment",
-   "started": "2026-11-28",
-   "new": true
-  },
-  {
-   "topic": "57488c531adf",
-   "display_name": "Alleged abuse in ICE detention",
-   "rank": 16,
-   "post_count": 283,
-   "category": "politics",
-   "started": "2026-11-28",
-   "new": true
-  },
-  {
-   "topic": "de2412b5cc51",
-   "display_name": "NBC pulls ad on Israel aid",
-   "rank": 17,
-   "post_count": 667,
+   "post_count": 1493,
    "category": "politics",
    "started": "2026-11-28",
    "new": false
@@ -165,73 +120,118 @@
   {
    "topic": "68567f362007",
    "display_name": "Musk's USAID cuts and child deaths",
-   "rank": 18,
-   "post_count": 2281,
+   "rank": 13,
+   "post_count": 2400,
    "category": "politics",
    "started": "2026-11-27",
    "new": false
   },
   {
-   "topic": "00fbbcfbde85",
-   "display_name": "GTA VI's Jason and Lucia",
+   "topic": "5a65ab5c4ae3",
+   "display_name": "MAGA group recruits for \"cold civil war\"",
+   "rank": 14,
+   "post_count": 299,
+   "category": "politics",
+   "started": "2026-11-29",
+   "new": true
+  },
+  {
+   "topic": "b032580ca23d",
+   "display_name": "Trump's agenda after midterm elections",
+   "rank": 15,
+   "post_count": 1067,
+   "category": "politics",
+   "started": "2026-11-28",
+   "new": false
+  },
+  {
+   "topic": "292b53219eeb",
+   "display_name": "UK may extend TV license to streamers",
+   "rank": 16,
+   "post_count": 467,
+   "category": "politics",
+   "started": "2026-11-29",
+   "new": true
+  },
+  {
+   "topic": "de2412b5cc51",
+   "display_name": "NBC pulls ad on Israel aid",
+   "rank": 17,
+   "post_count": 820,
+   "category": "politics",
+   "started": "2026-11-28",
+   "new": false
+  },
+  {
+   "topic": "c20eaa7789eb",
+   "display_name": "Victoria holds state election",
+   "rank": 18,
+   "post_count": 923,
+   "category": "politics",
+   "started": "2026-11-28",
+   "new": true
+  },
+  {
+   "topic": "6e83a5924f0d",
+   "display_name": "Ukraine claims Libya warship sinking",
    "rank": 19,
-   "post_count": 5016,
+   "post_count": 4614,
+   "category": "politics",
+   "started": "2026-11-22",
+   "new": false
+  },
+  {
+   "topic": "a3b64f1cc0e5",
+   "display_name": "Wab Kinew tells divisive premiers to quit",
+   "rank": 20,
+   "post_count": 610,
+   "category": "politics",
+   "started": "2026-11-26",
+   "new": false
+  },
+  {
+   "topic": "049763533cfe",
+   "display_name": "Macy's Thanksgiving Day Parade",
+   "rank": 21,
+   "post_count": 4412,
    "category": "entertainment",
    "started": "2026-11-25",
    "new": false
   },
   {
-   "topic": "9978857c5efa",
-   "display_name": "Burnham's UK-EU deal",
-   "rank": 20,
-   "post_count": 3974,
-   "category": "politics",
-   "started": "2026-11-22",
-   "new": false
-  },
-  {
    "topic": "eecf5d7b03b0",
    "display_name": "Medicare for All and universal healthcare",
-   "rank": 21,
-   "post_count": 1218,
-   "category": "politics",
-   "started": "2026-11-22",
-   "new": false
-  },
-  {
-   "topic": "5510cca87eba",
-   "display_name": "Van Hollen challenges Schumer",
    "rank": 22,
-   "post_count": 6853,
-   "category": "politics",
-   "started": "2026-11-14",
-   "new": false
-  },
-  {
-   "topic": "ce4371e3feb9",
-   "display_name": "Thanksgiving storm knocks out power",
-   "rank": 23,
-   "post_count": 1151,
-   "category": "other",
-   "started": "2026-11-25",
-   "new": false
-  },
-  {
-   "topic": "009cb287d0ef",
-   "display_name": "Earthquake off Manhattan Beach",
-   "rank": 24,
-   "post_count": 3614,
-   "category": "science-tech",
-   "started": "2026-11-28",
-   "new": false
-  },
-  {
-   "topic": "6e83a5924f0d",
-   "display_name": "Ukraine claims Libya warship sinking",
-   "rank": 25,
-   "post_count": 4487,
+   "post_count": 1277,
    "category": "politics",
    "started": "2026-11-22",
+   "new": false
+  },
+  {
+   "topic": "75f15cb115b2",
+   "display_name": "Man secretly records dates for AI",
+   "rank": 23,
+   "post_count": 390,
+   "category": "science-tech",
+   "started": "2026-11-29",
+   "new": true
+  },
+  {
+   "topic": "57488c531adf",
+   "display_name": "Alleged abuse in ICE detention",
+   "rank": 24,
+   "post_count": 368,
+   "category": "politics",
+   "started": "2026-11-28",
+   "new": true
+  },
+  {
+   "topic": "00fbbcfbde85",
+   "display_name": "GTA VI's Jason and Lucia",
+   "rank": 25,
+   "post_count": 5079,
+   "category": "entertainment",
+   "started": "2026-11-25",
    "new": false
   }
  ],
@@ -606,6 +606,7 @@
    "Wab Kinew tells divisive premiers to quit"
   ],
   "2026-11-29": [
+   "AI may threaten encryption",
    "Alanis Morissette uses ChatGPT for parenting",
    "Alleged abuse in ICE detention",
    "Anthropic's Claude AI outage and use",
@@ -613,6 +614,7 @@
    "BAAJA permitting reform bill",
    "Bird photography",
    "Burnham's UK-EU deal",
+   "Chiefs bench Harrison Butker",
    "Data center ballot measures",
    "EPA finds no Iowa contamination",
    "Earthquake off Manhattan Beach",
@@ -621,7 +623,9 @@
    "GTA VI's Jason and Lucia",
    "Hobbies women find attractive",
    "Iran Starlink use allegations",
+   "MAGA group recruits for \"cold civil war\"",
    "Macy's Thanksgiving Day Parade",
+   "Man secretly records dates for AI",
    "McCarthy's ice cream sandwich interview",
    "Medicare for All and universal healthcare",
    "Mike Love dies at 85",
@@ -630,7 +634,9 @@
    "NBC pulls ad on Israel aid",
    "Netanyahu offers Eisenkot rotation deal",
    "New Umineko anime announced",
+   "Nvidia reinstates Jensen Huang",
    "Ohio State vs. Michigan",
+   "Rick Rubin's AI creativity comments",
    "Spain heads to snap election",
    "Taiwan holds local elections",
    "Thanksgiving Day celebrations",
@@ -643,7 +649,9 @@
    "Ukraine claims Libya warship sinking",
    "Van Hollen challenges Schumer",
    "Victoria holds state election",
-   "Wolqotd royal lineage prompt"
+   "Wab Kinew tells divisive premiers to quit",
+   "Wolqotd royal lineage prompt",
+   "World tops 2C for nine straight days"
   ]
  }
 }
