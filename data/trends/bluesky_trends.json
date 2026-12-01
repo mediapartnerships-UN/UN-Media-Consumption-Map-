@@ -6,233 +6,233 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-01T00:13:00+00:00",
+ "retrieved_at": "2026-12-01T06:41:35+00:00",
  "date": "2026-12-01",
  "trends": [
   {
-   "topic": "57488c531adf",
-   "display_name": "Alleged abuse in ICE detention",
-   "rank": 1,
-   "post_count": 1016,
-   "category": "politics",
-   "started": "2026-11-28",
-   "new": false
-  },
-  {
-   "topic": "b032580ca23d",
-   "display_name": "Trump's agenda after midterm elections",
-   "rank": 2,
-   "post_count": 2150,
-   "category": "politics",
-   "started": "2026-11-28",
-   "new": false
-  },
-  {
    "topic": "9a8d3b89eaf4",
    "display_name": "Cryptographers probe AI encryption rumor",
-   "rank": 3,
-   "post_count": 1032,
+   "rank": 1,
+   "post_count": 1414,
    "category": "science-tech",
    "started": "2026-11-29",
    "new": true
   },
   {
-   "topic": "acd0c1506715",
-   "display_name": "Viral dry-canned burgers post",
-   "rank": 4,
-   "post_count": 319,
-   "category": "culture",
-   "started": "2026-11-30",
-   "new": false
-  },
-  {
-   "topic": "16f104c3763b",
-   "display_name": "Things missed from the 2000s",
-   "rank": 5,
-   "post_count": 553,
-   "category": "culture",
+   "topic": "11071608d1cf",
+   "display_name": "Russia's war in Ukraine continues",
+   "rank": 2,
+   "post_count": 499,
+   "category": "politics",
    "started": "2026-11-30",
    "new": true
   },
   {
-   "topic": "e86fab79578f",
-   "display_name": "Steam cancels February Next Fest",
-   "rank": 6,
-   "post_count": 405,
-   "category": "science-tech",
-   "started": "2026-11-30",
-   "new": true
-  },
-  {
-   "topic": "ed1df5db2c3a",
-   "display_name": "Ryan Gosling's Star Wars movie",
-   "rank": 7,
-   "post_count": 1262,
-   "category": "entertainment",
-   "started": "2026-11-30",
-   "new": true
-  },
-  {
-   "topic": "716f7ca460d4",
-   "display_name": "Jensen Huang heads to Capitol Hill",
-   "rank": 8,
-   "post_count": 3058,
-   "category": "business",
-   "started": "2026-11-24",
-   "new": false
-  },
-  {
-   "topic": "009cb287d0ef",
-   "display_name": "Earthquake off Manhattan Beach",
-   "rank": 9,
-   "post_count": 4147,
-   "category": "science-tech",
-   "started": "2026-11-28",
-   "new": false
-  },
-  {
-   "topic": "ea6ba0bc1b41",
-   "display_name": "Rebel canners and botulism risks",
-   "rank": 10,
-   "post_count": 1134,
+   "topic": "4f9ecd3d7ac5",
+   "display_name": "This year's personal accomplishments",
+   "rank": 3,
+   "post_count": 244,
    "category": "culture",
-   "started": "2026-11-30",
-   "new": false
+   "started": "2026-12-01",
+   "new": true
   },
   {
    "topic": "5510cca87eba",
    "display_name": "Van Hollen challenges Schumer",
-   "rank": 11,
-   "post_count": 8680,
+   "rank": 4,
+   "post_count": 9158,
    "category": "politics",
    "started": "2026-11-14",
    "new": false
   },
   {
-   "topic": "067678d9b69d",
-   "display_name": "Melania Trump unveils White House Christmas decor",
-   "rank": 12,
-   "post_count": 1445,
-   "category": "politics",
+   "topic": "6d6ef12d751f",
+   "display_name": "Boreen daily trivia scores",
+   "rank": 5,
+   "post_count": 1230,
+   "category": "entertainment",
+   "started": "2026-11-24",
+   "new": false
+  },
+  {
+   "topic": "e91b9e15d194",
+   "display_name": "Bird photography",
+   "rank": 6,
+   "post_count": 5891,
+   "category": "culture",
+   "started": "2026-11-11",
+   "new": false
+  },
+  {
+   "topic": "ded6426ab70c",
+   "display_name": "Flash flood risk for Southern California",
+   "rank": 7,
+   "post_count": 885,
+   "category": "science-tech",
+   "started": "2026-11-28",
+   "new": false
+  },
+  {
+   "topic": "e86fab79578f",
+   "display_name": "Steam cancels February Next Fest",
+   "rank": 8,
+   "post_count": 572,
+   "category": "science-tech",
    "started": "2026-11-30",
+   "new": true
+  },
+  {
+   "topic": "c25fd7eded56",
+   "display_name": "Day to end violence against women",
+   "rank": 9,
+   "post_count": 1450,
+   "category": "culture",
+   "started": "2026-11-25",
+   "new": false
+  },
+  {
+   "topic": "2917eb4fd266",
+   "display_name": "Mike Love dies at 85",
+   "rank": 10,
+   "post_count": 3470,
+   "category": "entertainment",
+   "started": "2026-11-29",
+   "new": false
+  },
+  {
+   "topic": "57488c531adf",
+   "display_name": "Alleged abuse in ICE detention",
+   "rank": 11,
+   "post_count": 1157,
+   "category": "politics",
+   "started": "2026-11-28",
+   "new": false
+  },
+  {
+   "topic": "2899359bbcb5",
+   "display_name": "Conservatives rethink move to Texas",
+   "rank": 12,
+   "post_count": 525,
+   "category": "politics",
+   "started": "2026-11-29",
    "new": true
   },
   {
    "topic": "924ca54a3f43",
    "display_name": "Spain votes in general election",
    "rank": 13,
-   "post_count": 2600,
+   "post_count": 2768,
    "category": "politics",
    "started": "2026-11-29",
    "new": false
   },
   {
+   "topic": "067678d9b69d",
+   "display_name": "Melania Trump unveils White House Christmas decor",
+   "rank": 14,
+   "post_count": 2025,
+   "category": "politics",
+   "started": "2026-11-30",
+   "new": true
+  },
+  {
    "topic": "68567f362007",
    "display_name": "Musk's USAID cuts and child deaths",
-   "rank": 14,
-   "post_count": 2960,
+   "rank": 15,
+   "post_count": 3245,
    "category": "politics",
    "started": "2026-11-27",
    "new": false
   },
   {
-   "topic": "984702addb0b",
-   "display_name": "Trump nominates Louie Gohmert",
-   "rank": 15,
-   "post_count": 210,
-   "category": "politics",
-   "started": "2026-11-30",
-   "new": true
-  },
-  {
-   "topic": "0e482e6c420e",
-   "display_name": "Hegseth revives military firing squads",
+   "topic": "8afc6d1e25ea",
+   "display_name": "Eisenkot rejects Netanyahu unity deal",
    "rank": 16,
-   "post_count": 145,
-   "category": "politics",
-   "started": "2026-11-30",
-   "new": true
-  },
-  {
-   "topic": "6cd529504917",
-   "display_name": "Trump family crypto token crash",
-   "rank": 17,
-   "post_count": 2720,
+   "post_count": 514,
    "category": "politics",
    "started": "2026-11-28",
-   "new": false
-  },
-  {
-   "topic": "ded6426ab70c",
-   "display_name": "Flash flood risk for Southern California",
-   "rank": 18,
-   "post_count": 596,
-   "category": "science-tech",
-   "started": "2026-11-28",
-   "new": false
-  },
-  {
-   "topic": "20c54bb24e96",
-   "display_name": "Knicks skip White House visit",
-   "rank": 19,
-   "post_count": 300,
-   "category": "sports",
-   "started": "2026-11-30",
    "new": true
   },
   {
    "topic": "62d26dc0b57e",
    "display_name": "Zelda: Ocarina of Time remake",
-   "rank": 20,
-   "post_count": 244,
+   "rank": 17,
+   "post_count": 287,
    "category": "entertainment",
    "started": "2026-11-28",
    "new": false
   },
   {
-   "topic": "c20eaa7789eb",
-   "display_name": "Greens eye Victorian opposition role",
-   "rank": 21,
-   "post_count": 1717,
+   "topic": "6a27ce676985",
+   "display_name": "Gaza families' donation appeals",
+   "rank": 18,
+   "post_count": 1910,
    "category": "politics",
-   "started": "2026-11-28",
-   "new": true
+   "started": "2026-11-17",
+   "new": false
   },
   {
    "topic": "00fbbcfbde85",
    "display_name": "GTA VI's Jason and Lucia",
-   "rank": 22,
-   "post_count": 5350,
+   "rank": 19,
+   "post_count": 5438,
    "category": "entertainment",
    "started": "2026-11-25",
    "new": false
   },
   {
-   "topic": "eecf5d7b03b0",
-   "display_name": "Medicare for All and universal healthcare",
-   "rank": 23,
-   "post_count": 1472,
-   "category": "politics",
-   "started": "2026-11-22",
-   "new": false
-  },
-  {
-   "topic": "c6e81bfaeb3d",
-   "display_name": "Tom Emmer on Muslim voters",
-   "rank": 24,
-   "post_count": 158,
+   "topic": "57670abc81dc",
+   "display_name": "UK rejects ban on bosses dating teen staff",
+   "rank": 20,
+   "post_count": 630,
    "category": "politics",
    "started": "2026-11-30",
    "new": true
   },
   {
-   "topic": "049763533cfe",
-   "display_name": "Macy's Thanksgiving Day Parade",
-   "rank": 25,
-   "post_count": 4591,
-   "category": "entertainment",
+   "topic": "8da15c7389a2",
+   "display_name": "Jeffries opposes stock trading ban bill",
+   "rank": 21,
+   "post_count": 160,
+   "category": "politics",
+   "started": "2026-11-30",
+   "new": true
+  },
+  {
+   "topic": "ea6ba0bc1b41",
+   "display_name": "Rebel canners and botulism risks",
+   "rank": 22,
+   "post_count": 1287,
+   "category": "culture",
+   "started": "2026-11-30",
+   "new": false
+  },
+  {
+   "topic": "d9288d7fc2bc",
+   "display_name": "US war with Iran",
+   "rank": 23,
+   "post_count": 136,
+   "category": "politics",
+   "started": "2026-11-30",
+   "new": false
+  },
+  {
+   "topic": "892aad2d4d59",
+   "display_name": "World tops 2C for nine straight days",
+   "rank": 24,
+   "post_count": 563,
+   "category": "science-tech",
    "started": "2026-11-25",
    "new": false
+  },
+  {
+   "topic": "a4c1b75a716f",
+   "display_name": "Nvidia adds GPU location tracking",
+   "rank": 25,
+   "post_count": 2141,
+   "category": "science-tech",
+   "started": "2026-11-24",
+   "new": true
   }
  ],
  "history": {
@@ -589,29 +589,43 @@
   ],
   "2026-12-01": [
    "Alleged abuse in ICE detention",
+   "Bird photography",
+   "Boreen daily trivia scores",
+   "Conservatives rethink move to Texas",
    "Cryptographers probe AI encryption rumor",
+   "Day to end violence against women",
    "Earthquake off Manhattan Beach",
+   "Eisenkot rejects Netanyahu unity deal",
    "Flash flood risk for Southern California",
    "GTA VI's Jason and Lucia",
+   "Gaza families' donation appeals",
    "Greens eye Victorian opposition role",
    "Hegseth revives military firing squads",
+   "Jeffries opposes stock trading ban bill",
    "Jensen Huang heads to Capitol Hill",
    "Knicks skip White House visit",
    "Macy's Thanksgiving Day Parade",
    "Medicare for All and universal healthcare",
    "Melania Trump unveils White House Christmas decor",
+   "Mike Love dies at 85",
    "Musk's USAID cuts and child deaths",
+   "Nvidia adds GPU location tracking",
    "Rebel canners and botulism risks",
+   "Russia's war in Ukraine continues",
    "Ryan Gosling's Star Wars movie",
    "Spain votes in general election",
    "Steam cancels February Next Fest",
    "Things missed from the 2000s",
+   "This year's personal accomplishments",
    "Tom Emmer on Muslim voters",
    "Trump family crypto token crash",
    "Trump nominates Louie Gohmert",
    "Trump's agenda after midterm elections",
+   "UK rejects ban on bosses dating teen staff",
+   "US war with Iran",
    "Van Hollen challenges Schumer",
    "Viral dry-canned burgers post",
+   "World tops 2C for nine straight days",
    "Zelda: Ocarina of Time remake"
   ]
  }
