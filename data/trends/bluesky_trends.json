@@ -6,194 +6,149 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-03T05:30:03+00:00",
+ "retrieved_at": "2026-12-03T13:39:48+00:00",
  "date": "2026-12-03",
  "trends": [
   {
-   "topic": "a3a60f1afccf",
-   "display_name": "Name a quote from Star Trek",
+   "topic": "9a8d3b89eaf4",
+   "display_name": "Anthropic details AI cryptography attack",
    "rank": 1,
-   "post_count": 298,
-   "category": "entertainment",
+   "post_count": 3131,
+   "category": "science-tech",
+   "started": "2026-11-29",
+   "new": false
+  },
+  {
+   "topic": "30ca37504213",
+   "display_name": "Calls to release Epstein files",
+   "rank": 2,
+   "post_count": 485,
+   "category": "politics",
+   "started": "2026-12-02",
+   "new": false
+  },
+  {
+   "topic": "6477c161bd4b",
+   "display_name": "Day of Persons with Disabilities",
+   "rank": 3,
+   "post_count": 121,
+   "category": "culture",
+   "started": "2026-12-03",
+   "new": true
+  },
+  {
+   "topic": "4473d9bf5650",
+   "display_name": "Trump's ties to Jensen Huang",
+   "rank": 4,
+   "post_count": 715,
+   "category": "politics",
    "started": "2026-12-02",
    "new": true
   },
   {
    "topic": "4f9ecd3d7ac5",
    "display_name": "Bluesky Wrapped 2026",
-   "rank": 2,
-   "post_count": 5029,
-   "category": "science-tech",
-   "started": "2026-12-01",
-   "new": true
-  },
-  {
-   "topic": "4473d9bf5650",
-   "display_name": "Trump's ties to Jensen Huang",
-   "rank": 3,
-   "post_count": 370,
-   "category": "politics",
-   "started": "2026-12-02",
-   "new": true
-  },
-  {
-   "topic": "e4478c87e2fc",
-   "display_name": "ICE plans social media monitoring",
-   "rank": 4,
-   "post_count": 3517,
-   "category": "politics",
-   "started": "2026-12-01",
-   "new": false
-  },
-  {
-   "topic": "8e89bdfc175b",
-   "display_name": "NSA urges post-quantum encryption shift",
    "rank": 5,
-   "post_count": 205,
+   "post_count": 6759,
    "category": "science-tech",
-   "started": "2026-12-02",
-   "new": true
-  },
-  {
-   "topic": "be100b4545f9",
-   "display_name": "Warren Buffett dies at 96",
-   "rank": 6,
-   "post_count": 3383,
-   "category": "business",
    "started": "2026-12-01",
    "new": true
   },
   {
    "topic": "a4c1b75a716f",
    "display_name": "Nvidia corruption allegations",
-   "rank": 7,
-   "post_count": 6372,
+   "rank": 6,
+   "post_count": 6757,
    "category": "business",
    "started": "2026-11-24",
    "new": true
   },
   {
-   "topic": "f64f95ec033c",
-   "display_name": "Maceo Parker dies at 83",
-   "rank": 8,
-   "post_count": 891,
-   "category": "entertainment",
-   "started": "2026-12-02",
-   "new": false
-  },
-  {
-   "topic": "f0f452f41273",
-   "display_name": "Survivor 51 new episode",
-   "rank": 9,
-   "post_count": 248,
-   "category": "entertainment",
-   "started": "2026-12-03",
-   "new": true
-  },
-  {
-   "topic": "2833fe578505",
-   "display_name": "Renaming John Wayne Airport",
-   "rank": 10,
-   "post_count": 2154,
-   "category": "culture",
+   "topic": "be100b4545f9",
+   "display_name": "Warren Buffett dies at 96",
+   "rank": 7,
+   "post_count": 3635,
+   "category": "business",
    "started": "2026-12-01",
    "new": true
   },
   {
-   "topic": "d3a6d2725e0e",
-   "display_name": "Nidal Hasan execution case",
-   "rank": 11,
-   "post_count": 136,
-   "category": "politics",
+   "topic": "711a19a7a242",
+   "display_name": "First day of December",
+   "rank": 8,
+   "post_count": 3256,
+   "category": "culture",
+   "started": "2026-12-01",
+   "new": false
+  },
+  {
+   "topic": "e91b9e15d194",
+   "display_name": "Bird photography",
+   "rank": 9,
+   "post_count": 6538,
+   "category": "culture",
+   "started": "2026-11-11",
+   "new": false
+  },
+  {
+   "topic": "660b9ffdfeed",
+   "display_name": "Spotify Wrapped audio twins",
+   "rank": 10,
+   "post_count": 2315,
+   "category": "entertainment",
    "started": "2026-12-02",
    "new": true
   },
   {
-   "topic": "8da15c7389a2",
-   "display_name": "Congress energy permitting overhaul vote",
-   "rank": 12,
-   "post_count": 2011,
+   "topic": "e7936acd4bdd",
+   "display_name": "Nvidia chips linked to Iran satellite",
+   "rank": 11,
+   "post_count": 125,
    "category": "politics",
-   "started": "2026-11-30",
+   "started": "2026-12-03",
+   "new": true
+  },
+  {
+   "topic": "e4478c87e2fc",
+   "display_name": "ICE plans social media monitoring",
+   "rank": 12,
+   "post_count": 3741,
+   "category": "politics",
+   "started": "2026-12-01",
    "new": false
   },
   {
    "topic": "11071608d1cf",
    "display_name": "Russian strikes hit Kharkiv and Kyiv",
    "rank": 13,
-   "post_count": 2795,
+   "post_count": 3305,
    "category": "politics",
    "started": "2026-11-30",
    "new": false
   },
   {
+   "topic": "6cd529504917",
+   "display_name": "Trump family crypto token crash",
+   "rank": 14,
+   "post_count": 3762,
+   "category": "politics",
+   "started": "2026-11-28",
+   "new": false
+  },
+  {
+   "topic": "b1956d7f7359",
+   "display_name": "Labour plans wider BBC licence fee",
+   "rank": 15,
+   "post_count": 370,
+   "category": "politics",
+   "started": "2026-12-02",
+   "new": true
+  },
+  {
    "topic": "3fcb8ae7b873",
    "display_name": "Alito questions AR-15 harm in school shootings",
-   "rank": 14,
-   "post_count": 1775,
-   "category": "politics",
-   "started": "2026-12-02",
-   "new": true
-  },
-  {
-   "topic": "a56eadca42c5",
-   "display_name": "Data center ballot measures",
-   "rank": 15,
-   "post_count": 11282,
-   "category": "politics",
-   "started": "2026-10-29",
-   "new": false
-  },
-  {
-   "topic": "eb1f0b6bf0aa",
-   "display_name": "AEW Dynamite weekly episode",
    "rank": 16,
-   "post_count": 106,
-   "category": "sports",
-   "started": "2026-12-03",
-   "new": true
-  },
-  {
-   "topic": "e2a506d7a796",
-   "display_name": "Apple Watch AI listens to conversations",
-   "rank": 17,
-   "post_count": 1065,
-   "category": "science-tech",
-   "started": "2026-12-02",
-   "new": false
-  },
-  {
-   "topic": "892aad2d4d59",
-   "display_name": "November becomes first month above 2C",
-   "rank": 18,
-   "post_count": 1096,
-   "category": "science-tech",
-   "started": "2026-11-25",
-   "new": false
-  },
-  {
-   "topic": "6a27ce676985",
-   "display_name": "Gaza families' donation appeals",
-   "rank": 19,
-   "post_count": 2288,
-   "category": "politics",
-   "started": "2026-11-17",
-   "new": false
-  },
-  {
-   "topic": "6c7dcd822349",
-   "display_name": "Israel's war in Gaza",
-   "rank": 20,
-   "post_count": 492,
-   "category": "politics",
-   "started": "2026-12-02",
-   "new": false
-  },
-  {
-   "topic": "6dcf4da0ca36",
-   "display_name": "US economic war against Iran",
-   "rank": 21,
-   "post_count": 138,
+   "post_count": 1942,
    "category": "politics",
    "started": "2026-12-02",
    "new": true
@@ -201,38 +156,83 @@
   {
    "topic": "10b1b791426e",
    "display_name": "Trump says no Iran deal needed",
-   "rank": 22,
-   "post_count": 297,
+   "rank": 17,
+   "post_count": 423,
    "category": "politics",
+   "started": "2026-12-02",
+   "new": true
+  },
+  {
+   "topic": "448761a872d2",
+   "display_name": "MLB locks out players",
+   "rank": 18,
+   "post_count": 989,
+   "category": "sports",
    "started": "2026-12-02",
    "new": true
   },
   {
    "topic": "e8c214304f07",
    "display_name": "Avengers: Doomsday surprise characters reported",
-   "rank": 23,
-   "post_count": 2719,
+   "rank": 19,
+   "post_count": 2790,
    "category": "entertainment",
    "started": "2026-11-25",
    "new": false
   },
   {
-   "topic": "8ba284217058",
-   "display_name": "Giving Tuesday donation appeals",
-   "rank": 24,
-   "post_count": 3199,
-   "category": "culture",
-   "started": "2026-11-25",
+   "topic": "d030e6a68124",
+   "display_name": "Dune: Part Three premiere",
+   "rank": 20,
+   "post_count": 158,
+   "category": "entertainment",
+   "started": "2026-12-03",
+   "new": true
+  },
+  {
+   "topic": "100e2bcf-4b4c-4726-8b69-c39c9449359d",
+   "display_name": "Michael Caine dies",
+   "rank": 21,
+   "post_count": 4289,
+   "category": "entertainment",
+   "started": "2026-12-01",
    "new": false
   },
   {
-   "topic": "c8982db57d26",
-   "display_name": "Ohio House District 44 race",
-   "rank": 25,
-   "post_count": 153,
+   "topic": "a56eadca42c5",
+   "display_name": "Data center ballot measures",
+   "rank": 22,
+   "post_count": 11350,
    "category": "politics",
+   "started": "2026-10-29",
+   "new": false
+  },
+  {
+   "topic": "518ea0c5b83d",
+   "display_name": "Winter sunset photos",
+   "rank": 23,
+   "post_count": 165,
+   "category": "culture",
    "started": "2026-12-02",
    "new": true
+  },
+  {
+   "topic": "57488c531adf",
+   "display_name": "Video of ICE arresting mother",
+   "rank": 24,
+   "post_count": 2631,
+   "category": "politics",
+   "started": "2026-11-28",
+   "new": false
+  },
+  {
+   "topic": "7d1a0fab5299",
+   "display_name": "Zyri voices Luffy in One Piece remake",
+   "rank": 25,
+   "post_count": 340,
+   "category": "entertainment",
+   "started": "2026-12-02",
+   "new": false
   }
  ],
  "history": {
@@ -572,29 +572,44 @@
   "2026-12-03": [
    "AEW Dynamite weekly episode",
    "Alito questions AR-15 harm in school shootings",
+   "Anthropic details AI cryptography attack",
    "Apple Watch AI listens to conversations",
    "Avengers: Doomsday surprise characters reported",
+   "Bird photography",
    "Bluesky Wrapped 2026",
+   "Calls to release Epstein files",
    "Congress energy permitting overhaul vote",
    "Data center ballot measures",
+   "Day of Persons with Disabilities",
+   "Dune: Part Three premiere",
+   "First day of December",
    "Gaza families' donation appeals",
    "Giving Tuesday donation appeals",
    "ICE plans social media monitoring",
    "Israel's war in Gaza",
+   "Labour plans wider BBC licence fee",
+   "MLB locks out players",
    "Maceo Parker dies at 83",
+   "Michael Caine dies",
    "NSA urges post-quantum encryption shift",
    "Name a quote from Star Trek",
    "Nidal Hasan execution case",
    "November becomes first month above 2C",
+   "Nvidia chips linked to Iran satellite",
    "Nvidia corruption allegations",
    "Ohio House District 44 race",
    "Renaming John Wayne Airport",
    "Russian strikes hit Kharkiv and Kyiv",
+   "Spotify Wrapped audio twins",
    "Survivor 51 new episode",
+   "Trump family crypto token crash",
    "Trump says no Iran deal needed",
    "Trump's ties to Jensen Huang",
    "US economic war against Iran",
-   "Warren Buffett dies at 96"
+   "Video of ICE arresting mother",
+   "Warren Buffett dies at 96",
+   "Winter sunset photos",
+   "Zyri voices Luffy in One Piece remake"
   ]
  }
 }
