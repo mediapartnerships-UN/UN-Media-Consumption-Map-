@@ -6,233 +6,233 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-09T06:58:11+00:00",
+ "retrieved_at": "2026-12-09T19:20:14+00:00",
  "date": "2026-12-09",
  "trends": [
   {
-   "topic": "aa375c872517",
-   "display_name": "Kodak resurrects microfilm",
+   "topic": "7de5ded4166f",
+   "display_name": "Central banks raise interest rates",
    "rank": 1,
-   "post_count": 233,
-   "category": "science-tech",
+   "post_count": 160,
+   "category": "business",
+   "started": "2026-12-09",
+   "new": true
+  },
+  {
+   "topic": "65b1719a17b0",
+   "display_name": "Kash Patel visits Moscow",
+   "rank": 2,
+   "post_count": 148,
+   "category": "politics",
+   "started": "2026-12-09",
+   "new": true
+  },
+  {
+   "topic": "058875b4e1db",
+   "display_name": "Spaceballs: The New One trailer",
+   "rank": 3,
+   "post_count": 682,
+   "category": "entertainment",
+   "started": "2026-12-09",
+   "new": true
+  },
+  {
+   "topic": "9f6ba3e6b525",
+   "display_name": "McConnell gives Senate farewell speech",
+   "rank": 4,
+   "post_count": 461,
+   "category": "politics",
+   "started": "2026-12-09",
+   "new": true
+  },
+  {
+   "topic": "91da00d92c3d",
+   "display_name": "Twin Peaks video game announced",
+   "rank": 5,
+   "post_count": 254,
+   "category": "entertainment",
    "started": "2026-12-09",
    "new": true
   },
   {
    "topic": "e7ca8c43bc79",
    "display_name": "Shows to watch instead of HBO's Harry Potter",
-   "rank": 2,
-   "post_count": 1278,
+   "rank": 6,
+   "post_count": 1749,
    "category": "entertainment",
    "started": "2026-12-08",
+   "new": false
+  },
+  {
+   "topic": "087eda8e9b5f",
+   "display_name": "Diana's revenge dress auctioned",
+   "rank": 7,
+   "post_count": 163,
+   "category": "culture",
+   "started": "2026-12-09",
+   "new": true
+  },
+  {
+   "topic": "e9b70ebdfda8",
+   "display_name": "DOJ charges three in Megaspeed case",
+   "rank": 8,
+   "post_count": 4981,
+   "category": "business",
+   "started": "2026-12-06",
+   "new": true
+  },
+  {
+   "topic": "573c711f71e6",
+   "display_name": "Andrew Tate charged in UK",
+   "rank": 9,
+   "post_count": 618,
+   "category": "other",
+   "started": "2026-12-09",
+   "new": true
+  },
+  {
+   "topic": "aa375c872517",
+   "display_name": "Kodak resurrects microfilm",
+   "rank": 10,
+   "post_count": 875,
+   "category": "science-tech",
+   "started": "2026-12-09",
+   "new": true
+  },
+  {
+   "topic": "e741dc84c457",
+   "display_name": "2028 Democratic primary field",
+   "rank": 11,
+   "post_count": 251,
+   "category": "politics",
+   "started": "2026-12-08",
+   "new": true
+  },
+  {
+   "topic": "8aa60a4dba38",
+   "display_name": "Trump's third-country deportations",
+   "rank": 12,
+   "post_count": 651,
+   "category": "politics",
+   "started": "2026-12-08",
+   "new": true
+  },
+  {
+   "topic": "88143b379c53",
+   "display_name": "Documents missing from Epstein files",
+   "rank": 13,
+   "post_count": 641,
+   "category": "politics",
+   "started": "2026-12-09",
+   "new": true
+  },
+  {
+   "topic": "9929d331b7a2",
+   "display_name": "BBC licence fee funding debate",
+   "rank": 14,
+   "post_count": 307,
+   "category": "politics",
+   "started": "2026-12-09",
+   "new": true
+  },
+  {
+   "topic": "500832b69b2c",
+   "display_name": "Carney's climate policy retreat",
+   "rank": 15,
+   "post_count": 285,
+   "category": "politics",
+   "started": "2026-12-08",
+   "new": true
+  },
+  {
+   "topic": "bb38da16a219",
+   "display_name": "Home Christmas tree decorating",
+   "rank": 16,
+   "post_count": 2223,
+   "category": "culture",
+   "started": "2026-12-03",
+   "new": false
+  },
+  {
+   "topic": "9356479ead9e",
+   "display_name": "Rubio renames AI chips \"SI chips\"",
+   "rank": 17,
+   "post_count": 219,
+   "category": "politics",
+   "started": "2026-12-09",
+   "new": true
+  },
+  {
+   "topic": "f5362f8ec138",
+   "display_name": "Rubio demands Zelenskyy gratitude",
+   "rank": 18,
+   "post_count": 182,
+   "category": "politics",
+   "started": "2026-12-09",
+   "new": true
+  },
+  {
+   "topic": "74d474870e51",
+   "display_name": "Zelensky criticizes Trump's G20 snub",
+   "rank": 19,
+   "post_count": 704,
+   "category": "politics",
+   "started": "2026-12-06",
+   "new": true
+  },
+  {
+   "topic": "c804516bb103",
+   "display_name": "Trump ties troop pullout to shutdown",
+   "rank": 20,
+   "post_count": 4578,
+   "category": "politics",
+   "started": "2026-12-06",
+   "new": false
+  },
+  {
+   "topic": "c41d5ae8d7ec",
+   "display_name": "Attacks on Asian New Yorkers",
+   "rank": 21,
+   "post_count": 158,
+   "category": "politics",
+   "started": "2026-12-08",
+   "new": true
+  },
+  {
+   "topic": "6a27ce676985",
+   "display_name": "Winter storm floods Gaza tents",
+   "rank": 22,
+   "post_count": 4110,
+   "category": "politics",
+   "started": "2026-11-17",
    "new": false
   },
   {
    "topic": "fa9ae102286e",
    "display_name": "Frank Miller reportedly dies",
-   "rank": 3,
-   "post_count": 4515,
-   "category": "entertainment",
-   "started": "2026-12-08",
-   "new": false
-  },
-  {
-   "topic": "aa0f446b913b",
-   "display_name": "Twitch 2026 recap",
-   "rank": 4,
-   "post_count": 1410,
-   "category": "entertainment",
-   "started": "2026-12-08",
-   "new": false
-  },
-  {
-   "topic": "16855cf62142",
-   "display_name": "Steven Cheung leaves White House",
-   "rank": 5,
-   "post_count": 1166,
-   "category": "politics",
-   "started": "2026-12-08",
-   "new": false
-  },
-  {
-   "topic": "0752e68b003c",
-   "display_name": "Russia's record troop losses in Ukraine",
-   "rank": 6,
-   "post_count": 1841,
-   "category": "politics",
-   "started": "2026-12-05",
-   "new": false
-  },
-  {
-   "topic": "8f89afc48b15",
-   "display_name": "Pride and Prejudice gets new ending",
-   "rank": 7,
-   "post_count": 1629,
-   "category": "culture",
-   "started": "2026-12-03",
-   "new": true
-  },
-  {
-   "topic": "2c8b3d7c0cc9",
-   "display_name": "Google launches Nano Banana 3",
-   "rank": 8,
-   "post_count": 102,
-   "category": "science-tech",
-   "started": "2026-12-08",
-   "new": true
-  },
-  {
-   "topic": "711a19a7a242",
-   "display_name": "Advent calendar day 8",
-   "rank": 9,
-   "post_count": 5438,
-   "category": "culture",
-   "started": "2026-12-01",
-   "new": true
-  },
-  {
-   "topic": "be9db9b3a5ad",
-   "display_name": "Embarrassing work holiday party stories",
-   "rank": 10,
-   "post_count": 485,
-   "category": "culture",
-   "started": "2026-12-04",
-   "new": false
-  },
-  {
-   "topic": "6d6ef12d751f",
-   "display_name": "Boreen daily trivia scores",
-   "rank": 11,
-   "post_count": 2754,
-   "category": "entertainment",
-   "started": "2026-11-24",
-   "new": false
-  },
-  {
-   "topic": "c804516bb103",
-   "display_name": "Trump ties troop pullout to shutdown",
-   "rank": 12,
-   "post_count": 4215,
-   "category": "politics",
-   "started": "2026-12-06",
-   "new": false
-  },
-  {
-   "topic": "1b7c7ca5cc49",
-   "display_name": "Missile strike reported in Riyadh",
-   "rank": 13,
-   "post_count": 183,
-   "category": "politics",
-   "started": "2026-12-08",
-   "new": true
-  },
-  {
-   "topic": "fa0e87639bc1",
-   "display_name": "US-Israel war with Iran",
-   "rank": 14,
-   "post_count": 288,
-   "category": "politics",
-   "started": "2026-12-07",
-   "new": true
-  },
-  {
-   "topic": "d7f243f87a79",
-   "display_name": "Epstein files bill",
-   "rank": 15,
-   "post_count": 3450,
-   "category": "politics",
-   "started": "2026-12-01",
-   "new": false
-  },
-  {
-   "topic": "ca6c5e009d3d",
-   "display_name": "White House ballroom lacks bathrooms",
-   "rank": 16,
-   "post_count": 1048,
-   "category": "politics",
-   "started": "2026-12-08",
-   "new": true
-  },
-  {
-   "topic": "eca7d05c247b",
-   "display_name": "Trump aide emails Fed on rate cuts",
-   "rank": 17,
-   "post_count": 528,
-   "category": "politics",
-   "started": "2026-12-07",
-   "new": true
-  },
-  {
-   "topic": "7707f6e335ab",
-   "display_name": "Avengers: Doomsday X-Men clip",
-   "rank": 18,
-   "post_count": 1060,
-   "category": "entertainment",
-   "started": "2026-12-08",
-   "new": true
-  },
-  {
-   "topic": "00fbbcfbde85",
-   "display_name": "GTA VI's Jason and Lucia",
-   "rank": 19,
-   "post_count": 6749,
-   "category": "entertainment",
-   "started": "2026-11-25",
-   "new": false
-  },
-  {
-   "topic": "0ef4c2005528",
-   "display_name": "Fetterman on AOC Senate run",
-   "rank": 20,
-   "post_count": 1501,
-   "category": "politics",
-   "started": "2026-12-08",
-   "new": false
-  },
-  {
-   "topic": "6f729332437a",
-   "display_name": "Unhinged job advice prompt",
-   "rank": 21,
-   "post_count": 772,
-   "category": "entertainment",
-   "started": "2026-12-08",
-   "new": false
-  },
-  {
-   "topic": "e4478c87e2fc",
-   "display_name": "ICE raids Colorado activists' home",
-   "rank": 22,
-   "post_count": 7849,
-   "category": "politics",
-   "started": "2026-12-01",
-   "new": true
-  },
-  {
-   "topic": "5f6bdc8f3296",
-   "display_name": "Official Lord of the Rings smart ring",
    "rank": 23,
-   "post_count": 1183,
-   "category": "science-tech",
+   "post_count": 4924,
+   "category": "entertainment",
    "started": "2026-12-08",
    "new": false
   },
   {
-   "topic": "68a2e5ead3db",
-   "display_name": "Anthropic's Claude AI",
+   "topic": "3a7cdf226e9f",
+   "display_name": "\"Met my spouse the traditional way\" meme",
    "rank": 24,
-   "post_count": 725,
-   "category": "science-tech",
-   "started": "2026-12-05",
+   "post_count": 2267,
+   "category": "culture",
+   "started": "2026-12-07",
    "new": false
   },
   {
-   "topic": "e9b70ebdfda8",
-   "display_name": "Nvidia lawyer questions Huang's judgment",
+   "topic": "8cad19302694",
+   "display_name": "ChatGPT and Tumbler Ridge shooting",
    "rank": 25,
-   "post_count": 4630,
-   "category": "politics",
-   "started": "2026-12-06",
-   "new": false
+   "post_count": 349,
+   "category": "science-tech",
+   "started": "2026-12-08",
+   "new": true
   }
  ],
  "history": {
@@ -618,12 +618,23 @@
    "Zelensky visits London"
   ],
   "2026-12-09": [
+   "\"Met my spouse the traditional way\" meme",
+   "2028 Democratic primary field",
    "Advent calendar day 8",
+   "Andrew Tate charged in UK",
    "Anniversary of John Lennon's death",
    "Anthropic's Claude AI",
+   "Attacks on Asian New Yorkers",
    "Avengers: Doomsday X-Men clip",
+   "BBC licence fee funding debate",
    "Boreen daily trivia scores",
+   "Carney's climate policy retreat",
+   "Central banks raise interest rates",
+   "ChatGPT and Tumbler Ridge shooting",
+   "DOJ charges three in Megaspeed case",
    "Data center ballot measures",
+   "Diana's revenge dress auctioned",
+   "Documents missing from Epstein files",
    "Embarrassing work holiday party stories",
    "Epstein files bill",
    "Fetterman on AOC Senate run",
@@ -635,7 +646,9 @@
    "Home Christmas tree decorating",
    "ICE raids Colorado activists' home",
    "Jim Cramer's on-air meltdown over Nvidia",
+   "Kash Patel visits Moscow",
    "Kodak resurrects microfilm",
+   "McConnell gives Senate farewell speech",
    "Missile strike reported in Riyadh",
    "NYPD adds 100 subway officers",
    "Nicky Hilton's nanny lobster salad story",
@@ -644,19 +657,26 @@
    "Official Lord of the Rings smart ring",
    "Pride and Prejudice gets new ending",
    "Rick Scott criticizes Canadian healthcare",
+   "Rubio demands Zelenskyy gratitude",
+   "Rubio renames AI chips \"SI chips\"",
    "Russia's record troop losses in Ukraine",
    "Saxony-Anhalt premier vote",
    "Shows to watch instead of HBO's Harry Potter",
    "Sonic 4 trailer arrives tomorrow",
+   "Spaceballs: The New One trailer",
    "Steven Cheung leaves White House",
    "Trump aide emails Fed on rate cuts",
    "Trump arch and TikTok funds",
    "Trump ties troop pullout to shutdown",
+   "Trump's third-country deportations",
+   "Twin Peaks video game announced",
    "Twitch 2026 recap",
    "US-Israel war with Iran",
    "Unhinged job advice prompt",
    "Unseasonably warm December weather",
-   "White House ballroom lacks bathrooms"
+   "White House ballroom lacks bathrooms",
+   "Winter storm floods Gaza tents",
+   "Zelensky criticizes Trump's G20 snub"
   ]
  }
 }
