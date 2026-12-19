@@ -6,233 +6,233 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-19T15:59:53+00:00",
+ "retrieved_at": "2026-12-19T19:45:37+00:00",
  "date": "2026-12-19",
  "trends": [
   {
-   "topic": "2890a0cfee14",
-   "display_name": "Trump bypasses Congress on Israel arms",
+   "topic": "668fa4c26afa",
+   "display_name": "Epstein files",
    "rank": 1,
-   "post_count": 176,
+   "post_count": 1983,
+   "category": "politics",
+   "started": "2026-12-18",
+   "new": true
+  },
+  {
+   "topic": "3919c4b00d9c",
+   "display_name": "Serbia Prva Iskra plant explosions",
+   "rank": 2,
+   "post_count": 236,
    "category": "politics",
    "started": "2026-12-19",
    "new": true
   },
   {
+   "topic": "0389fd149c50",
+   "display_name": "UK PM proposes daily school PE",
+   "rank": 3,
+   "post_count": 647,
+   "category": "politics",
+   "started": "2026-12-19",
+   "new": true
+  },
+  {
+   "topic": "e7c277cc37c5",
+   "display_name": "Hegseth misspeaks at Turning Point",
+   "rank": 4,
+   "post_count": 1954,
+   "category": "politics",
+   "started": "2026-12-17",
+   "new": true
+  },
+  {
+   "topic": "d97df5adec52",
+   "display_name": "Avengers: Doomsday reviews",
+   "rank": 5,
+   "post_count": 8654,
+   "category": "entertainment",
+   "started": "2026-12-16",
+   "new": false
+  },
+  {
+   "topic": "df196540d768",
+   "display_name": "TV characters to the rescue",
+   "rank": 6,
+   "post_count": 988,
+   "category": "entertainment",
+   "started": "2026-12-19",
+   "new": true
+  },
+  {
+   "topic": "4d75c55ed248",
+   "display_name": "Iowa vs. Tennessee",
+   "rank": 7,
+   "post_count": 240,
+   "category": "sports",
+   "started": "2026-12-19",
+   "new": true
+  },
+  {
+   "topic": "bb38da16a219",
+   "display_name": "Home Christmas tree decorating",
+   "rank": 8,
+   "post_count": 7463,
+   "category": "culture",
+   "started": "2026-12-03",
+   "new": false
+  },
+  {
+   "topic": "b8e8486013ff",
+   "display_name": "MLB bans Pride Night uniforms",
+   "rank": 9,
+   "post_count": 1006,
+   "category": "sports",
+   "started": "2026-12-18",
+   "new": true
+  },
+  {
    "topic": "85b0e113ed3c",
    "display_name": "FAA pushes AI for air traffic control",
-   "rank": 2,
-   "post_count": 421,
+   "rank": 10,
+   "post_count": 535,
    "category": "science-tech",
+   "started": "2026-12-19",
+   "new": true
+  },
+  {
+   "topic": "2fa45867e5d1",
+   "display_name": "DHS moves to deport Somali refugees",
+   "rank": 11,
+   "post_count": 1396,
+   "category": "politics",
+   "started": "2026-12-19",
+   "new": true
+  },
+  {
+   "topic": "99abbd19ee05",
+   "display_name": "Calls to impeach Trump",
+   "rank": 12,
+   "post_count": 907,
+   "category": "politics",
+   "started": "2026-12-17",
+   "new": false
+  },
+  {
+   "topic": "2890a0cfee14",
+   "display_name": "Trump bypasses Congress on Israel arms",
+   "rank": 13,
+   "post_count": 479,
+   "category": "politics",
+   "started": "2026-12-19",
+   "new": true
+  },
+  {
+   "topic": "3c8ca8663008",
+   "display_name": "Supreme Court memo on Dobbs leak inquiry",
+   "rank": 14,
+   "post_count": 163,
+   "category": "politics",
    "started": "2026-12-19",
    "new": true
   },
   {
    "topic": "6741dc4e7665",
    "display_name": "Protests against ICE operations",
-   "rank": 3,
-   "post_count": 184,
+   "rank": 15,
+   "post_count": 319,
    "category": "politics",
    "started": "2026-12-19",
    "new": true
   },
   {
-   "topic": "668fa4c26afa",
-   "display_name": "Epstein files",
-   "rank": 4,
-   "post_count": 1460,
-   "category": "politics",
-   "started": "2026-12-18",
-   "new": true
-  },
-  {
-   "topic": "0389fd149c50",
-   "display_name": "UK PM proposes daily school PE",
-   "rank": 5,
-   "post_count": 374,
-   "category": "politics",
-   "started": "2026-12-19",
-   "new": true
-  },
-  {
-   "topic": "b8e8486013ff",
-   "display_name": "MLB bans Pride Night uniforms",
-   "rank": 6,
-   "post_count": 841,
-   "category": "sports",
-   "started": "2026-12-18",
-   "new": true
-  },
-  {
-   "topic": "d97df5adec52",
-   "display_name": "Avengers: Doomsday reviews",
-   "rank": 7,
-   "post_count": 8059,
-   "category": "entertainment",
-   "started": "2026-12-16",
-   "new": false
-  },
-  {
-   "topic": "19e2f1de0dd3",
-   "display_name": "2026 year in review",
-   "rank": 8,
-   "post_count": 1051,
-   "category": "other",
-   "started": "2026-12-17",
-   "new": false
-  },
-  {
-   "topic": "f65fc1f5d1f8",
-   "display_name": "Last sky photo in camera roll",
-   "rank": 9,
-   "post_count": 1285,
+   "topic": "8bc204225c75",
+   "display_name": "Gen Z drives physical media comeback",
+   "rank": 16,
+   "post_count": 120,
    "category": "culture",
-   "started": "2026-12-18",
-   "new": false
-  },
-  {
-   "topic": "1105fb9fea75",
-   "display_name": "Dune: Part Three hits theaters",
-   "rank": 10,
-   "post_count": 1307,
-   "category": "entertainment",
-   "started": "2026-12-17",
-   "new": false
-  },
-  {
-   "topic": "e7c277cc37c5",
-   "display_name": "Hegseth misspeaks at Turning Point",
-   "rank": 11,
-   "post_count": 1648,
-   "category": "politics",
-   "started": "2026-12-17",
-   "new": true
-  },
-  {
-   "topic": "2fa45867e5d1",
-   "display_name": "Trump administration moves to deport Somali refugees",
-   "rank": 12,
-   "post_count": 992,
-   "category": "politics",
    "started": "2026-12-19",
    "new": true
   },
   {
    "topic": "0d2190e27300",
    "display_name": "Zelensky gives up on Trump",
-   "rank": 13,
-   "post_count": 3465,
-   "category": "politics",
-   "started": "2026-12-15",
-   "new": true
-  },
-  {
-   "topic": "99abbd19ee05",
-   "display_name": "Calls to impeach Trump",
-   "rank": 14,
-   "post_count": 774,
-   "category": "politics",
-   "started": "2026-12-17",
-   "new": false
-  },
-  {
-   "topic": "a7fcc7269bd7",
-   "display_name": "Arrest warrant for Border Patrol agent",
-   "rank": 15,
-   "post_count": 5380,
-   "category": "politics",
-   "started": "2026-12-15",
-   "new": false
-  },
-  {
-   "topic": "f3c7664f34ac",
-   "display_name": "Possible US military Cuba operation",
-   "rank": 16,
-   "post_count": 870,
-   "category": "politics",
-   "started": "2026-12-17",
-   "new": false
-  },
-  {
-   "topic": "d999d1a239e5",
-   "display_name": "AI avatars of dead loved ones",
    "rank": 17,
-   "post_count": 1203,
-   "category": "science-tech",
-   "started": "2026-12-18",
+   "post_count": 3575,
+   "category": "politics",
+   "started": "2026-12-15",
    "new": true
   },
   {
-   "topic": "de022e90c13e",
-   "display_name": "Luigi Mangione federal sentencing",
+   "topic": "a7c57cad2025",
+   "display_name": "A'ja Wilson pregnancy and engagement",
    "rank": 18,
-   "post_count": 1005,
-   "category": "politics",
-   "started": "2026-12-18",
-   "new": true
-  },
-  {
-   "topic": "7afe2d62d582",
-   "display_name": "Trump praises Kim Jong Un ties",
-   "rank": 19,
-   "post_count": 385,
-   "category": "politics",
-   "started": "2026-12-18",
-   "new": true
-  },
-  {
-   "topic": "bcb2fa65ed4f",
-   "display_name": "Brentford vs. Newcastle",
-   "rank": 20,
-   "post_count": 137,
+   "post_count": 115,
    "category": "sports",
    "started": "2026-12-19",
    "new": true
   },
   {
-   "topic": "c9634d91195a",
-   "display_name": "Temperatures plunge after record warmth",
-   "rank": 21,
-   "post_count": 4636,
+   "topic": "19e2f1de0dd3",
+   "display_name": "2026 year in review",
+   "rank": 19,
+   "post_count": 1171,
    "category": "other",
-   "started": "2026-12-05",
+   "started": "2026-12-17",
    "new": false
   },
   {
-   "topic": "bb38da16a219",
-   "display_name": "Home Christmas tree decorating",
-   "rank": 22,
-   "post_count": 7331,
-   "category": "culture",
-   "started": "2026-12-03",
-   "new": false
-  },
-  {
-   "topic": "2df879c8288a",
-   "display_name": "John Travolta's GQ photoshoot",
-   "rank": 23,
-   "post_count": 527,
+   "topic": "1105fb9fea75",
+   "display_name": "Dune: Part Three hits theaters",
+   "rank": 20,
+   "post_count": 1434,
    "category": "entertainment",
-   "started": "2026-12-18",
-   "new": true
+   "started": "2026-12-17",
+   "new": false
   },
   {
-   "topic": "929bdb51ef06",
-   "display_name": "Burnham's House of Lords plan",
-   "rank": 24,
-   "post_count": 3225,
+   "topic": "f3c7664f34ac",
+   "display_name": "Possible US military Cuba operation",
+   "rank": 21,
+   "post_count": 954,
    "category": "politics",
    "started": "2026-12-17",
    "new": false
   },
   {
-   "topic": "daf0a2eda45b",
-   "display_name": "Matt Turner's performance against Vancouver",
-   "rank": 25,
-   "post_count": 633,
-   "category": "sports",
+   "topic": "551437ad817d",
+   "display_name": "Rick Scott criticizes Canadian healthcare",
+   "rank": 22,
+   "post_count": 6075,
+   "category": "politics",
+   "started": "2026-12-05",
+   "new": false
+  },
+  {
+   "topic": "de022e90c13e",
+   "display_name": "Luigi Mangione federal sentencing",
+   "rank": 23,
+   "post_count": 1062,
+   "category": "politics",
    "started": "2026-12-18",
    "new": true
+  },
+  {
+   "topic": "d999d1a239e5",
+   "display_name": "AI avatars of dead loved ones",
+   "rank": 24,
+   "post_count": 1226,
+   "category": "science-tech",
+   "started": "2026-12-18",
+   "new": true
+  },
+  {
+   "topic": "a7fcc7269bd7",
+   "display_name": "Arrest warrant for Border Patrol agent",
+   "rank": 25,
+   "post_count": 5423,
+   "category": "politics",
+   "started": "2026-12-15",
+   "new": false
   }
  ],
  "history": {
@@ -589,6 +589,7 @@
   ],
   "2026-12-19": [
    "2026 year in review",
+   "A'ja Wilson pregnancy and engagement",
    "AI avatars of dead loved ones",
    "Advent calendar days 18 and 19",
    "Age and number of homes lived in",
@@ -600,15 +601,18 @@
    "Brentford vs. Newcastle",
    "Burnham's House of Lords plan",
    "Calls to impeach Trump",
+   "DHS moves to deport Somali refugees",
    "Dave Bautista criticizes Trump",
    "Dune: Part Three hits theaters",
    "Epstein files",
    "FAA pushes AI for air traffic control",
+   "Gen Z drives physical media comeback",
    "Geneviève Bujold dies at 84",
    "Hegseth calls social studies fake",
    "Hegseth misspeaks at Turning Point",
    "Hegseth's \"four Bs\" speech",
    "Home Christmas tree decorating",
+   "Iowa vs. Tennessee",
    "John Travolta's GQ photoshoot",
    "Last sky photo in camera roll",
    "Luigi Mangione federal sentencing",
@@ -616,9 +620,13 @@
    "Matt Turner's performance against Vancouver",
    "Possible US military Cuba operation",
    "Protests against ICE operations",
+   "Rick Scott criticizes Canadian healthcare",
    "Rubio clears way to deport Somalis",
    "Schumer outlines Senate Democratic agenda",
    "Senate farm bill vote",
+   "Serbia Prva Iskra plant explosions",
+   "Supreme Court memo on Dobbs leak inquiry",
+   "TV characters to the rescue",
    "Temperatures plunge after record warmth",
    "Thompson family at Mangione hearing",
    "Trump administration moves to deport Somali refugees",

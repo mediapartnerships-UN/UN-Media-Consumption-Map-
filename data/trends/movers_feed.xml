@@ -5,8 +5,15 @@
     <link>https://shakcoder.github.io/UN-Media-Consumption-Map-/topics.html</link>
     <description>The Topic Explorer's daily movers list: which of the tracked UN-relevant topics are rising or falling in worldwide Wikipedia attention, published figures only. Decision support, not a measure of media coverage or public opinion.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:45:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:01:32 +0000</lastBuildDate>
     <atom:link href="https://shakcoder.github.io/UN-Media-Consumption-Map-/data/trends/movers_feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Topic movers 2026-12-18: Mpox +242%, 5G +193%, United Nations Climate Change conference -77%</title>
+      <link>https://shakcoder.github.io/UN-Media-Consumption-Map-/topics.html</link>
+      <guid isPermaLink="false">atlas-movers-2026-12-18</guid>
+      <pubDate>Sat, 19 Dec 2026 21:01:32 +0000</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;Topic movers, measured through 2026-12-18:&lt;/b&gt; attention in the 7 days to that date compared with the prior 30 days.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Rising&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Mpox +242%&lt;/li&gt;&lt;li&gt;5G +193%&lt;/li&gt;&lt;li&gt;Renewable energy +70% (driven by English Wikipedia)&lt;/li&gt;&lt;li&gt;Debt relief +67% (driven by English Wikipedia)&lt;/li&gt;&lt;li&gt;Dengue fever +45%&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Falling&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;United Nations Climate Change conference -77% (driven by English Wikipedia)&lt;/li&gt;&lt;li&gt;International Court of Justice -48%&lt;/li&gt;&lt;li&gt;International Criminal Court -45%&lt;/li&gt;&lt;li&gt;Measles -40%&lt;/li&gt;&lt;li&gt;Polio -36% (driven by English Wikipedia)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;179 topics measured in 22 languages; 4 tracked topics could not be measured today (no current data, too little traffic, or quarantined as non-organic) and are excluded rather than scored from stale figures. Velocity is measured from Wikipedia reading patterns per language edition, volume-weighted: what people look up, not what media publish. Attention trends are decision support, never a measure of media coverage or public opinion.&lt;/p&gt;&lt;p&gt;&lt;a href="https://shakcoder.github.io/UN-Media-Consumption-Map-/topics.html"&gt;Open the Topic Explorer&lt;/a&gt; for detail, language breakdowns and custom date ranges.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Topic movers 2026-12-17: 5G +189%, Mpox +157%, United Nations Climate Change conference -78%</title>
       <link>https://shakcoder.github.io/UN-Media-Consumption-Map-/topics.html</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="false">atlas-movers-2026-11-14</guid>
       <pubDate>Sun, 15 Nov 2026 22:16:05 +0000</pubDate>
       <description>&lt;p&gt;&lt;b&gt;Topic movers, measured through 2026-11-14:&lt;/b&gt; attention in the 7 days to that date compared with the prior 30 days.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Rising&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;United Nations Climate Change conference +437%&lt;/li&gt;&lt;li&gt;Dengue fever +186%&lt;/li&gt;&lt;li&gt;Recycling +92%&lt;/li&gt;&lt;li&gt;Ocean acidification +82%&lt;/li&gt;&lt;li&gt;Measles +58%&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Falling&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Renewable energy -61%&lt;/li&gt;&lt;li&gt;Mpox -60%&lt;/li&gt;&lt;li&gt;International Criminal Court -59%&lt;/li&gt;&lt;li&gt;Vocational education -48%&lt;/li&gt;&lt;li&gt;Tropical cyclone -40% (driven by English Wikipedia)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;177 topics measured in 22 languages; 6 tracked topics could not be measured today (no current data, too little traffic, or quarantined as non-organic) and are excluded rather than scored from stale figures. Velocity is measured from Wikipedia reading patterns per language edition, volume-weighted: what people look up, not what media publish. Attention trends are decision support, never a measure of media coverage or public opinion.&lt;/p&gt;&lt;p&gt;&lt;a href="https://shakcoder.github.io/UN-Media-Consumption-Map-/topics.html"&gt;Open the Topic Explorer&lt;/a&gt; for detail, language breakdowns and custom date ranges.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Topic movers 2026-11-13: United Nations Climate Change conference +378%, Measles +78%, Renewable energy -73%</title>
-      <link>https://shakcoder.github.io/UN-Media-Consumption-Map-/topics.html</link>
-      <guid isPermaLink="false">atlas-movers-2026-11-13</guid>
-      <pubDate>Sat, 14 Nov 2026 21:54:25 +0000</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;Topic movers, measured through 2026-11-13:&lt;/b&gt; attention in the 7 days to that date compared with the prior 30 days.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Rising&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;United Nations Climate Change conference +378% (driven by English Wikipedia)&lt;/li&gt;&lt;li&gt;Measles +78%&lt;/li&gt;&lt;li&gt;Dengue fever +69%&lt;/li&gt;&lt;li&gt;Recycling +61%&lt;/li&gt;&lt;li&gt;Ocean acidification +58%&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Falling&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Renewable energy -73% (driven by Vietnamese Wikipedia)&lt;/li&gt;&lt;li&gt;International Criminal Court -61%&lt;/li&gt;&lt;li&gt;Mpox -58%&lt;/li&gt;&lt;li&gt;Vocational education -50%&lt;/li&gt;&lt;li&gt;Digital divide -47% (driven by English Wikipedia)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;177 topics measured in 22 languages; 6 tracked topics could not be measured today (no current data, too little traffic, or quarantined as non-organic) and are excluded rather than scored from stale figures. Velocity is measured from Wikipedia reading patterns per language edition, volume-weighted: what people look up, not what media publish. Attention trends are decision support, never a measure of media coverage or public opinion.&lt;/p&gt;&lt;p&gt;&lt;a href="https://shakcoder.github.io/UN-Media-Consumption-Map-/topics.html"&gt;Open the Topic Explorer&lt;/a&gt; for detail, language breakdowns and custom date ranges.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
