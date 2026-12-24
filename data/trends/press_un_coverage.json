@@ -8,7 +8,7 @@
   "window_days": 7,
   "lag_days": 2,
   "min_stories": 100,
-  "generated_at": "2026-12-23T21:25:58+00:00",
+  "generated_at": "2026-12-24T21:26:38+00:00",
   "coverage": {
    "countries_with_share": 174,
    "countries_share_withheld_low_volume": 21,
@@ -4423,46 +4423,46 @@
   },
   "ITA": {
    "window": {
-    "start": "2026-11-30",
-    "end": "2026-12-06"
+    "start": "2026-12-16",
+    "end": "2026-12-22"
    },
-   "stories_total": 44161,
-   "stories_un": 352,
+   "stories_total": 42760,
+   "stories_un": 333,
    "daily": [
     {
-     "date": "2026-11-30",
-     "un": 38,
-     "total": 6471
+     "date": "2026-12-16",
+     "un": 75,
+     "total": 7205
     },
     {
-     "date": "2026-12-01",
-     "un": 62,
-     "total": 7163
+     "date": "2026-12-17",
+     "un": 42,
+     "total": 7209
     },
     {
-     "date": "2026-12-02",
-     "un": 45,
-     "total": 6837
+     "date": "2026-12-18",
+     "un": 44,
+     "total": 6618
     },
     {
-     "date": "2026-12-03",
-     "un": 79,
-     "total": 7153
+     "date": "2026-12-19",
+     "un": 17,
+     "total": 5049
     },
     {
-     "date": "2026-12-04",
-     "un": 60,
-     "total": 6819
+     "date": "2026-12-20",
+     "un": 8,
+     "total": 4546
     },
     {
-     "date": "2026-12-05",
-     "un": 54,
-     "total": 5228
+     "date": "2026-12-21",
+     "un": 30,
+     "total": 5814
     },
     {
-     "date": "2026-12-06",
-     "un": 14,
-     "total": 4490
+     "date": "2026-12-22",
+     "un": 117,
+     "total": 6319
     }
    ],
    "collection": {
@@ -4470,9 +4470,9 @@
     "name": "Italy - National",
     "source_count": 144
    },
-   "retrieved": "2026-12-08",
-   "source": "Media Cloud national collection ‘Italy - National’ (id 34412372) | UN-phrase share of stories 2026-11-30 to 2026-12-06 | https://search.mediacloud.org/ | retrieved 2026-12-08",
-   "share_pct": 0.8
+   "retrieved": "2026-12-24",
+   "source": "Media Cloud national collection ‘Italy - National’ (id 34412372) | UN-phrase share of stories 2026-12-16 to 2026-12-22 | https://search.mediacloud.org/ | retrieved 2026-12-24",
+   "share_pct": 0.78
   },
   "JAM": {
    "window": {
@@ -5007,46 +5007,46 @@
   },
   "KWT": {
    "window": {
-    "start": "2026-12-02",
-    "end": "2026-12-08"
+    "start": "2026-12-16",
+    "end": "2026-12-22"
    },
-   "stories_total": 1620,
+   "stories_total": 1593,
    "stories_un": 67,
    "daily": [
     {
-     "date": "2026-12-02",
-     "un": 13,
-     "total": 277
+     "date": "2026-12-16",
+     "un": 12,
+     "total": 268
     },
     {
-     "date": "2026-12-03",
-     "un": 6,
-     "total": 219
+     "date": "2026-12-17",
+     "un": 12,
+     "total": 281
     },
     {
-     "date": "2026-12-04",
-     "un": 1,
-     "total": 140
-    },
-    {
-     "date": "2026-12-05",
-     "un": 7,
-     "total": 204
-    },
-    {
-     "date": "2026-12-06",
+     "date": "2026-12-18",
      "un": 3,
-     "total": 230
+     "total": 135
     },
     {
-     "date": "2026-12-07",
-     "un": 13,
-     "total": 250
+     "date": "2026-12-19",
+     "un": 14,
+     "total": 211
     },
     {
-     "date": "2026-12-08",
-     "un": 24,
-     "total": 300
+     "date": "2026-12-20",
+     "un": 5,
+     "total": 196
+    },
+    {
+     "date": "2026-12-21",
+     "un": 5,
+     "total": 261
+    },
+    {
+     "date": "2026-12-22",
+     "un": 16,
+     "total": 241
     }
    ],
    "collection": {
@@ -5054,52 +5054,52 @@
     "name": "Kuwait - National",
     "source_count": 24
    },
-   "retrieved": "2026-12-10",
-   "source": "Media Cloud national collection ‘Kuwait - National’ (id 34412071) | UN-phrase share of stories 2026-12-02 to 2026-12-08 | https://search.mediacloud.org/ | retrieved 2026-12-10",
-   "share_pct": 4.14
+   "retrieved": "2026-12-24",
+   "source": "Media Cloud national collection ‘Kuwait - National’ (id 34412071) | UN-phrase share of stories 2026-12-16 to 2026-12-22 | https://search.mediacloud.org/ | retrieved 2026-12-24",
+   "share_pct": 4.21
   },
   "LAO": {
    "window": {
-    "start": "2026-12-02",
-    "end": "2026-12-08"
+    "start": "2026-12-16",
+    "end": "2026-12-22"
    },
-   "stories_total": 716,
-   "stories_un": 38,
+   "stories_total": 790,
+   "stories_un": 53,
    "daily": [
     {
-     "date": "2026-12-02",
+     "date": "2026-12-16",
      "un": 6,
-     "total": 96
+     "total": 136
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-17",
+     "un": 18,
+     "total": 149
+    },
+    {
+     "date": "2026-12-18",
+     "un": 7,
+     "total": 107
+    },
+    {
+     "date": "2026-12-19",
      "un": 5,
-     "total": 116
+     "total": 87
     },
     {
-     "date": "2026-12-04",
-     "un": 5,
-     "total": 124
+     "date": "2026-12-20",
+     "un": 2,
+     "total": 78
     },
     {
-     "date": "2026-12-05",
-     "un": 3,
-     "total": 63
+     "date": "2026-12-21",
+     "un": 4,
+     "total": 110
     },
     {
-     "date": "2026-12-06",
-     "un": 3,
-     "total": 84
-    },
-    {
-     "date": "2026-12-07",
-     "un": 6,
-     "total": 120
-    },
-    {
-     "date": "2026-12-08",
-     "un": 10,
-     "total": 113
+     "date": "2026-12-22",
+     "un": 11,
+     "total": 123
     }
    ],
    "collection": {
@@ -5107,9 +5107,9 @@
     "name": "Lao People's Democratic Republic - National",
     "source_count": 11
    },
-   "retrieved": "2026-12-10",
-   "source": "Media Cloud national collection ‘Lao People's Democratic Republic - National’ (id 34412160) | UN-phrase share of stories 2026-12-02 to 2026-12-08 | https://search.mediacloud.org/ | retrieved 2026-12-10",
-   "share_pct": 5.31
+   "retrieved": "2026-12-24",
+   "source": "Media Cloud national collection ‘Lao People's Democratic Republic - National’ (id 34412160) | UN-phrase share of stories 2026-12-16 to 2026-12-22 | https://search.mediacloud.org/ | retrieved 2026-12-24",
+   "share_pct": 6.71
   },
   "LBN": {
    "window": {
@@ -5219,46 +5219,46 @@
   },
   "LBY": {
    "window": {
-    "start": "2026-12-02",
-    "end": "2026-12-08"
+    "start": "2026-12-16",
+    "end": "2026-12-22"
    },
-   "stories_total": 193,
+   "stories_total": 223,
    "stories_un": 12,
    "daily": [
     {
-     "date": "2026-12-02",
-     "un": 1,
-     "total": 9
+     "date": "2026-12-16",
+     "un": 3,
+     "total": 30
     },
     {
-     "date": "2026-12-03",
-     "un": 1,
-     "total": 12
+     "date": "2026-12-17",
+     "un": 4,
+     "total": 29
     },
     {
-     "date": "2026-12-04",
+     "date": "2026-12-18",
+     "un": 2,
+     "total": 27
+    },
+    {
+     "date": "2026-12-19",
+     "un": 1,
+     "total": 29
+    },
+    {
+     "date": "2026-12-20",
+     "un": 1,
+     "total": 32
+    },
+    {
+     "date": "2026-12-21",
+     "un": 1,
+     "total": 40
+    },
+    {
+     "date": "2026-12-22",
      "un": 0,
-     "total": 26
-    },
-    {
-     "date": "2026-12-05",
-     "un": 3,
-     "total": 40
-    },
-    {
-     "date": "2026-12-06",
-     "un": 1,
-     "total": 35
-    },
-    {
-     "date": "2026-12-07",
-     "un": 3,
-     "total": 31
-    },
-    {
-     "date": "2026-12-08",
-     "un": 3,
-     "total": 40
+     "total": 36
     }
    ],
    "collection": {
@@ -5266,52 +5266,52 @@
     "name": "Libya - National",
     "source_count": 13
    },
-   "retrieved": "2026-12-10",
-   "source": "Media Cloud national collection ‘Libya - National’ (id 38380279) | UN-phrase share of stories 2026-12-02 to 2026-12-08 | https://search.mediacloud.org/ | retrieved 2026-12-10",
-   "share_pct": 6.22
+   "retrieved": "2026-12-24",
+   "source": "Media Cloud national collection ‘Libya - National’ (id 38380279) | UN-phrase share of stories 2026-12-16 to 2026-12-22 | https://search.mediacloud.org/ | retrieved 2026-12-24",
+   "share_pct": 5.38
   },
   "LCA": {
    "window": {
-    "start": "2026-12-02",
-    "end": "2026-12-08"
+    "start": "2026-12-16",
+    "end": "2026-12-22"
    },
-   "stories_total": 402,
-   "stories_un": 54,
+   "stories_total": 197,
+   "stories_un": 21,
    "daily": [
     {
-     "date": "2026-12-02",
-     "un": 9,
-     "total": 77
-    },
-    {
-     "date": "2026-12-03",
-     "un": 12,
-     "total": 65
-    },
-    {
-     "date": "2026-12-04",
+     "date": "2026-12-16",
      "un": 10,
-     "total": 62
+     "total": 78
     },
     {
-     "date": "2026-12-05",
-     "un": 7,
-     "total": 56
-    },
-    {
-     "date": "2026-12-06",
-     "un": 3,
-     "total": 35
-    },
-    {
-     "date": "2026-12-07",
-     "un": 4,
-     "total": 54
-    },
-    {
-     "date": "2026-12-08",
+     "date": "2026-12-17",
      "un": 9,
-     "total": 53
+     "total": 43
+    },
+    {
+     "date": "2026-12-18",
+     "un": 0,
+     "total": 22
+    },
+    {
+     "date": "2026-12-19",
+     "un": 0,
+     "total": 25
+    },
+    {
+     "date": "2026-12-20",
+     "un": 0,
+     "total": 6
+    },
+    {
+     "date": "2026-12-21",
+     "un": 2,
+     "total": 7
+    },
+    {
+     "date": "2026-12-22",
+     "un": 0,
+     "total": 16
     }
    ],
    "collection": {
@@ -5319,50 +5319,50 @@
     "name": "Saint Lucia - National",
     "source_count": 10
    },
-   "retrieved": "2026-12-10",
-   "source": "Media Cloud national collection ‘Saint Lucia - National’ (id 34412141) | UN-phrase share of stories 2026-12-02 to 2026-12-08 | https://search.mediacloud.org/ | retrieved 2026-12-10",
-   "share_pct": 13.43
+   "retrieved": "2026-12-24",
+   "source": "Media Cloud national collection ‘Saint Lucia - National’ (id 34412141) | UN-phrase share of stories 2026-12-16 to 2026-12-22 | https://search.mediacloud.org/ | retrieved 2026-12-24",
+   "share_pct": 10.66
   },
   "LIE": {
    "window": {
-    "start": "2026-12-02",
-    "end": "2026-12-08"
+    "start": "2026-12-16",
+    "end": "2026-12-22"
    },
    "stories_total": 0,
    "stories_un": 0,
    "daily": [
     {
-     "date": "2026-12-02",
+     "date": "2026-12-16",
      "un": 0,
      "total": 0
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-17",
      "un": 0,
      "total": 0
     },
     {
-     "date": "2026-12-04",
+     "date": "2026-12-18",
      "un": 0,
      "total": 0
     },
     {
-     "date": "2026-12-05",
+     "date": "2026-12-19",
      "un": 0,
      "total": 0
     },
     {
-     "date": "2026-12-06",
+     "date": "2026-12-20",
      "un": 0,
      "total": 0
     },
     {
-     "date": "2026-12-07",
+     "date": "2026-12-21",
      "un": 0,
      "total": 0
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-22",
      "un": 0,
      "total": 0
     }
@@ -5372,8 +5372,8 @@
     "name": "Liechtenstein - National",
     "source_count": 3
    },
-   "retrieved": "2026-12-10",
-   "source": "Media Cloud national collection ‘Liechtenstein - National’ (id 38380281) | UN-phrase share of stories 2026-12-02 to 2026-12-08 | https://search.mediacloud.org/ | retrieved 2026-12-10",
+   "retrieved": "2026-12-24",
+   "source": "Media Cloud national collection ‘Liechtenstein - National’ (id 38380281) | UN-phrase share of stories 2026-12-16 to 2026-12-22 | https://search.mediacloud.org/ | retrieved 2026-12-24",
    "share_withheld": true,
    "low_volume_note": "Only 0 stories monitored in this window (below the 100-story floor) — too few to quote a share honestly."
   },
