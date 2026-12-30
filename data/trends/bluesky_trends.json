@@ -6,51 +6,51 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-30T18:38:31+00:00",
+ "retrieved_at": "2026-12-30T22:00:07+00:00",
  "date": "2026-12-30",
  "trends": [
   {
+   "topic": "48f1c69cad27",
+   "display_name": "ICE detention and deportations",
+   "rank": 1,
+   "post_count": 1203,
+   "category": "politics",
+   "started": "2026-12-27",
+   "new": false
+  },
+  {
+   "topic": "a9aa481a353f",
+   "display_name": "Personal 2026 year in review",
+   "rank": 2,
+   "post_count": 4958,
+   "category": "culture",
+   "started": "2026-12-28",
+   "new": true
+  },
+  {
    "topic": "bc1203d1e1eb",
    "display_name": "Tao Lin's AI unemployment video",
-   "rank": 1,
-   "post_count": 487,
-   "category": "science-tech",
-   "started": "2026-12-30",
-   "new": true
-  },
-  {
-   "topic": "36762893dab5",
-   "display_name": "Musk prediction deadline nears",
-   "rank": 2,
-   "post_count": 293,
-   "category": "science-tech",
-   "started": "2026-12-29",
-   "new": true
-  },
-  {
-   "topic": "0f04999b62e3",
-   "display_name": "Kering CEO compares customers to cows",
    "rank": 3,
-   "post_count": 750,
-   "category": "business",
-   "started": "2026-12-30",
-   "new": true
-  },
-  {
-   "topic": "f994e1e3d22b",
-   "display_name": "Meta defends Alexandr Wang's leaked remarks",
-   "rank": 4,
-   "post_count": 2497,
+   "post_count": 1202,
    "category": "science-tech",
-   "started": "2026-12-29",
+   "started": "2026-12-30",
    "new": true
   },
   {
    "topic": "0167f36ef757",
    "display_name": "SpaceX used Anthropic AI to train Grok",
-   "rank": 5,
-   "post_count": 137,
+   "rank": 4,
+   "post_count": 346,
    "category": "science-tech",
+   "started": "2026-12-30",
+   "new": true
+  },
+  {
+   "topic": "0f04999b62e3",
+   "display_name": "Kering CEO compares customers to cows",
+   "rank": 5,
+   "post_count": 945,
+   "category": "business",
    "started": "2026-12-30",
    "new": true
   },
@@ -58,7 +58,7 @@
    "topic": "8350e2629c94",
    "display_name": "Homan plans Cuban deportations to Africa",
    "rank": 6,
-   "post_count": 465,
+   "post_count": 758,
    "category": "politics",
    "started": "2026-12-30",
    "new": true
@@ -67,25 +67,16 @@
    "topic": "15d4c0e3be6e",
    "display_name": "Fetterman named to Foreign Relations Committee",
    "rank": 7,
-   "post_count": 6404,
+   "post_count": 7147,
    "category": "politics",
    "started": "2026-12-29",
    "new": true
   },
   {
-   "topic": "9f7fdbf00503",
-   "display_name": "Rubio family's Cuba exile story",
-   "rank": 8,
-   "post_count": 2423,
-   "category": "politics",
-   "started": "2026-12-28",
-   "new": false
-  },
-  {
    "topic": "945965bb1f80",
    "display_name": "Pacific storm hits the West",
-   "rank": 9,
-   "post_count": 1340,
+   "rank": 8,
+   "post_count": 1544,
    "category": "other",
    "started": "2026-12-28",
    "new": false
@@ -93,146 +84,155 @@
   {
    "topic": "db66e9a1eaac",
    "display_name": "Russia strikes Ukraine before truce",
-   "rank": 10,
-   "post_count": 482,
+   "rank": 9,
+   "post_count": 640,
    "category": "politics",
    "started": "2026-12-30",
    "new": true
   },
   {
-   "topic": "a05687721fd8",
-   "display_name": "Number one song when you were born",
-   "rank": 11,
-   "post_count": 665,
-   "category": "entertainment",
-   "started": "2026-12-28",
-   "new": true
-  },
-  {
-   "topic": "7b68e6ae13f3",
-   "display_name": "Top news stories of 2026",
-   "rank": 12,
-   "post_count": 650,
-   "category": "other",
-   "started": "2026-12-29",
-   "new": true
-  },
-  {
-   "topic": "48f1c69cad27",
-   "display_name": "ICE detention and deportations",
-   "rank": 13,
-   "post_count": 1068,
-   "category": "politics",
-   "started": "2026-12-27",
-   "new": false
-  },
-  {
-   "topic": "c22165976cda",
-   "display_name": "Trump says US \"hanging around\" Iran",
-   "rank": 14,
-   "post_count": 1808,
-   "category": "politics",
-   "started": "2026-12-28",
-   "new": false
-  },
-  {
-   "topic": "b584955a701e",
-   "display_name": "Trump reportedly calls Taiwan indefensible",
-   "rank": 15,
-   "post_count": 2727,
-   "category": "politics",
-   "started": "2026-12-27",
-   "new": true
-  },
-  {
-   "topic": "a9aa481a353f",
-   "display_name": "Reflections and goals for 2027",
-   "rank": 16,
-   "post_count": 3450,
+   "topic": "2f26416997e4",
+   "display_name": "Week between the holidays",
+   "rank": 10,
+   "post_count": 17234,
    "category": "culture",
+   "started": "2026-12-24",
+   "new": false
+  },
+  {
+   "topic": "9f7fdbf00503",
+   "display_name": "Rubio family's Cuba exile story",
+   "rank": 11,
+   "post_count": 2599,
+   "category": "politics",
    "started": "2026-12-28",
-   "new": true
+   "new": false
+  },
+  {
+   "topic": "d6c69ff21357",
+   "display_name": "Congress presses DOJ on Epstein files",
+   "rank": 12,
+   "post_count": 806,
+   "category": "politics",
+   "started": "2026-12-29",
+   "new": false
   },
   {
    "topic": "6434cd461d97",
-   "display_name": "Pope Leo urges US-Cuba dialogue",
-   "rank": 17,
-   "post_count": 61650,
+   "display_name": "US intel says Cuban regime entrenched",
+   "rank": 13,
+   "post_count": 61934,
    "category": "politics",
    "started": "2026-12-16",
    "new": true
   },
   {
-   "topic": "2f26416997e4",
-   "display_name": "Week between the holidays",
-   "rank": 18,
-   "post_count": 17004,
-   "category": "culture",
-   "started": "2026-12-24",
-   "new": false
-  },
-  {
    "topic": "0d5b9ea9de3b",
    "display_name": "Art vs. Artist 2026",
-   "rank": 19,
-   "post_count": 5215,
+   "rank": 14,
+   "post_count": 5314,
    "category": "culture",
    "started": "2026-12-24",
    "new": false
   },
   {
-   "topic": "f5374217957c",
-   "display_name": "One TV show for four days",
-   "rank": 20,
-   "post_count": 1414,
-   "category": "entertainment",
+   "topic": "f994e1e3d22b",
+   "display_name": "Alexandr Wang apologizes for remarks",
+   "rank": 15,
+   "post_count": 2662,
+   "category": "science-tech",
+   "started": "2026-12-29",
+   "new": true
+  },
+  {
+   "topic": "36762893dab5",
+   "display_name": "Musk prediction deadline nears",
+   "rank": 16,
+   "post_count": 347,
+   "category": "science-tech",
    "started": "2026-12-29",
    "new": true
   },
   {
    "topic": "c6ed909e224b",
    "display_name": "Activists oppose US war on Cuba",
-   "rank": 21,
-   "post_count": 352,
+   "rank": 17,
+   "post_count": 438,
    "category": "politics",
    "started": "2026-12-30",
    "new": true
   },
   {
-   "topic": "d6c69ff21357",
-   "display_name": "Congress presses DOJ on Epstein files",
-   "rank": 22,
-   "post_count": 684,
-   "category": "politics",
+   "topic": "f5374217957c",
+   "display_name": "One TV show for four days",
+   "rank": 18,
+   "post_count": 1475,
+   "category": "entertainment",
    "started": "2026-12-29",
-   "new": false
+   "new": true
   },
   {
    "topic": "3b6bd11028f9",
-   "display_name": "Truth Social previews court case",
-   "rank": 23,
-   "post_count": 426,
+   "display_name": "Truth Social court case",
+   "rank": 19,
+   "post_count": 473,
    "category": "politics",
    "started": "2026-12-29",
-   "new": true
-  },
-  {
-   "topic": "3a74bcf1c47d",
-   "display_name": "Trump says Putin wants peace",
-   "rank": 24,
-   "post_count": 118,
-   "category": "politics",
-   "started": "2026-12-30",
    "new": true
   },
   {
    "topic": "f34ebdde70d6",
    "display_name": "Netanyahu official residence dispute",
-   "rank": 25,
-   "post_count": 942,
+   "rank": 20,
+   "post_count": 994,
    "category": "politics",
    "started": "2026-12-28",
    "new": false
+  },
+  {
+   "topic": "4681a2be9b02",
+   "display_name": "Age yourself with a movie",
+   "rank": 21,
+   "post_count": 3000,
+   "category": "entertainment",
+   "started": "2026-12-28",
+   "new": false
+  },
+  {
+   "topic": "63de13841118",
+   "display_name": "Fed minutes signal more rate hikes",
+   "rank": 22,
+   "post_count": 176,
+   "category": "business",
+   "started": "2026-12-29",
+   "new": true
+  },
+  {
+   "topic": "c22165976cda",
+   "display_name": "Trump says US \"hanging around\" Iran",
+   "rank": 23,
+   "post_count": 1914,
+   "category": "politics",
+   "started": "2026-12-28",
+   "new": false
+  },
+  {
+   "topic": "739d0f748409",
+   "display_name": "College football bowl season",
+   "rank": 24,
+   "post_count": 129,
+   "category": "sports",
+   "started": "2026-12-30",
+   "new": true
+  },
+  {
+   "topic": "3a74bcf1c47d",
+   "display_name": "Trump says Putin wants peace",
+   "rank": 25,
+   "post_count": 120,
+   "category": "politics",
+   "started": "2026-12-30",
+   "new": true
   }
  ],
  "history": {
@@ -568,14 +568,17 @@
   "2026-12-30": [
    "Activists oppose US war on Cuba",
    "Age yourself with a movie",
+   "Alexandr Wang apologizes for remarks",
    "Art vs. Artist 2026",
    "Avengers: Doomsday",
    "Boreen daily trivia game",
    "Carney rejects US orders",
+   "College football bowl season",
    "Congress presses DOJ on Epstein files",
    "F-16 jets collide on Tucson runway",
    "Fatal police shooting in Oregon",
    "Favorite fictional villains",
+   "Fed minutes signal more rate hikes",
    "Fetterman named to Foreign Relations Committee",
    "Gemini model code breach",
    "Homan plans Cuban deportations to Africa",
@@ -589,6 +592,7 @@
    "One TV show for four days",
    "Original character year-end prompts",
    "Pacific storm hits the West",
+   "Personal 2026 year in review",
    "Pop-Tart mascot attacks Grillo's pickle",
    "Pope Leo urges US-Cuba dialogue",
    "Pope Leo urges US-Cuba talks",
@@ -608,7 +612,9 @@
    "Trump reportedly calls Taiwan indefensible",
    "Trump says Putin wants peace",
    "Trump says US \"hanging around\" Iran",
+   "Truth Social court case",
    "Truth Social previews court case",
+   "US intel says Cuban regime entrenched",
    "Ukrainian missiles hit Bryansk plant",
    "Vatican confirms papal puppy Max",
    "Warriors trade for Anthony Davis",
